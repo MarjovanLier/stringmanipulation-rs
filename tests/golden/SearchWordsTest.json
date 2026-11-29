@@ -1,0 +1,640 @@
+[
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWords",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "MacDonald"
+                ],
+                "result": "macdonald"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWords",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Hello World"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWords",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Hèllo Wørld"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWords",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "a/b/c"
+                ],
+                "result": "a b c"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWords",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello_world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWords",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "[Hello*World!]"
+                ],
+                "result": "[hello world!]"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsAtSymbol",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello@world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsAtSymbol",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "user@domain"
+                ],
+                "result": "user domain"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsDoubleQuote",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello\"world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsDoubleQuote",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "\"quoted\""
+                ],
+                "result": "quoted"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsDoubleQuote",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "say \"hello\" world"
+                ],
+                "result": "say hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "12345"
+                ],
+                "result": "12345"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "!@#$%"
+                ],
+                "result": "! #$%"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "  hello   world  "
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello / world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "  hello / world  "
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNegative",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "\fCafe\f"
+                ],
+                "result": "\fcafe\f"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsNullInput",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    null
+                ],
+                "result": null
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsOpeningBrackets",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello(world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsOpeningBrackets",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "(test"
+                ],
+                "result": "test"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsOpeningBrackets",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello{world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsOpeningBrackets",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "{test}"
+                ],
+                "result": "test"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsQuestionMark",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello?world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsQuestionMark",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "what?where?"
+                ],
+                "result": "what where"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsQuestionMark",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "question?"
+                ],
+                "result": "question"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSlashUnderscore",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello/world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSlashUnderscore",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "path/to/file"
+                ],
+                "result": "path to file"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSlashUnderscore",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello_world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSlashUnderscore",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "snake_case_name"
+                ],
+                "result": "snake case name"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSpecialCharacters",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello}world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSpecialCharacters",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello)world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSpecialCharacters",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello\\world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSpecialCharacters",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello:world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSpecialCharacters",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello,world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsSpecialCharacters",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "hello.world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    {
+                        "bytes": "fffe"
+                    }
+                ],
+                "result": {
+                    "bytes": "fffe"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    {
+                        "bytes": "436166c3"
+                    }
+                ],
+                "result": {
+                    "bytes": "636166c3"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "\u0000hello\u0000"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "\fhello"
+                ],
+                "result": "\fhello"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "tab\there"
+                ],
+                "result": "tab\there"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "   "
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "A__B"
+                ],
+                "result": "a b"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "a   b"
+                ],
+                "result": "a b"
+            }
+        ]
+    },
+    {
+        "testClass": "SearchWordsTest",
+        "test": "searchWordsByteEdgeCases",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "“Quoted”"
+                ],
+                "result": "quoted"
+            }
+        ]
+    }
+]

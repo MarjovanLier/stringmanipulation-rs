@@ -1,0 +1,940 @@
+[
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiEmptyString",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiInvalidCharacter",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\uZZZZ"
+                ],
+                "result": "\\uZZZZ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c0"
+                ],
+                "result": "À"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c1"
+                ],
+                "result": "Á"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c2"
+                ],
+                "result": "Â"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c3"
+                ],
+                "result": "Ã"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c4"
+                ],
+                "result": "Ä"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c5"
+                ],
+                "result": "Å"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c6"
+                ],
+                "result": "Æ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c7"
+                ],
+                "result": "Ç"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c8"
+                ],
+                "result": "È"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00c9"
+                ],
+                "result": "É"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ca"
+                ],
+                "result": "Ê"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00cb"
+                ],
+                "result": "Ë"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00cc"
+                ],
+                "result": "Ì"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00cd"
+                ],
+                "result": "Í"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ce"
+                ],
+                "result": "Î"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00cf"
+                ],
+                "result": "Ï"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d1"
+                ],
+                "result": "Ñ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d2"
+                ],
+                "result": "Ò"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d3"
+                ],
+                "result": "Ó"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 19,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d4"
+                ],
+                "result": "Ô"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 20,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d5"
+                ],
+                "result": "Õ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 21,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d6"
+                ],
+                "result": "Ö"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 22,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d8"
+                ],
+                "result": "Ø"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 23,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00d9"
+                ],
+                "result": "Ù"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 24,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00da"
+                ],
+                "result": "Ú"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 25,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00db"
+                ],
+                "result": "Û"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 26,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00dc"
+                ],
+                "result": "Ü"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 27,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00dd"
+                ],
+                "result": "Ý"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 28,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00df"
+                ],
+                "result": "ß"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 29,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e0"
+                ],
+                "result": "à"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 30,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e1"
+                ],
+                "result": "á"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 31,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e2"
+                ],
+                "result": "â"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 32,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e3"
+                ],
+                "result": "ã"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 33,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e4"
+                ],
+                "result": "ä"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 34,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e5"
+                ],
+                "result": "å"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 35,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e6"
+                ],
+                "result": "æ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 36,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e7"
+                ],
+                "result": "ç"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 37,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e8"
+                ],
+                "result": "è"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 38,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e9"
+                ],
+                "result": "é"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 39,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ea"
+                ],
+                "result": "ê"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 40,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00eb"
+                ],
+                "result": "ë"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 41,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ec"
+                ],
+                "result": "ì"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 42,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ed"
+                ],
+                "result": "í"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 43,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ee"
+                ],
+                "result": "î"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 44,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ef"
+                ],
+                "result": "ï"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 45,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f0"
+                ],
+                "result": "ð"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 46,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f1"
+                ],
+                "result": "ñ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 47,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f2"
+                ],
+                "result": "ò"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 48,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f3"
+                ],
+                "result": "ó"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 49,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f4"
+                ],
+                "result": "ô"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 50,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f5"
+                ],
+                "result": "õ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 51,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f6"
+                ],
+                "result": "ö"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 52,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f8"
+                ],
+                "result": "ø"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 53,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00f9"
+                ],
+                "result": "ù"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 54,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00fa"
+                ],
+                "result": "ú"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 55,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00fb"
+                ],
+                "result": "û"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 56,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00fc"
+                ],
+                "result": "ü"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 57,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00fd"
+                ],
+                "result": "ý"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiMapping",
+        "dataSet": 58,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00ff"
+                ],
+                "result": "ÿ"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiNullInput",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    null
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiEscapeEdgeCases",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00E9"
+                ],
+                "result": "\\u00E9"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiEscapeEdgeCases",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\u00e"
+                ],
+                "result": "\\u00e"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiEscapeEdgeCases",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "\\\\u00e9"
+                ],
+                "result": "\\é"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiEscapeEdgeCases",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    "x\\u00c9y"
+                ],
+                "result": "xÉy"
+            }
+        ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiEscapeEdgeCases",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    }
+]

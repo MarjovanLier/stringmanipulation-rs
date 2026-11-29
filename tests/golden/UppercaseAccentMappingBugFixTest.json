@@ -1,0 +1,1530 @@
+[
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsLongUppercaseString",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆÀÆ"
+                ],
+                "result": "AAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAEAAE"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Café"
+                ],
+                "result": "Cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "CaFÉ"
+                ],
+                "result": "CaFE"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Résumé"
+                ],
+                "result": "Resume"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "RéSuMé"
+                ],
+                "result": "ReSuMe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Naïve"
+                ],
+                "result": "Naive"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "NaÏvE"
+                ],
+                "result": "NaIvE"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Zürich"
+                ],
+                "result": "Zurich"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ZüRiCh"
+                ],
+                "result": "ZuRiCh"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "München"
+                ],
+                "result": "Munchen"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsMixedCasePreserved",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "MüNcHeN"
+                ],
+                "result": "MuNcHeN"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "HELLO"
+                ],
+                "result": "HELLO"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "WORLD"
+                ],
+                "result": "WORLD"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ABC123"
+                ],
+                "result": "ABC123"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "TEST!"
+                ],
+                "result": "TEST!"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    {
+                        "bytes": "fffe"
+                    }
+                ],
+                "result": {
+                    "bytes": "fffe"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    {
+                        "bytes": "808182"
+                    }
+                ],
+                "result": {
+                    "bytes": "808182"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsNegativeFlow",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    {
+                        "bytes": "c380fffe"
+                    }
+                ],
+                "result": {
+                    "bytes": "41fffe"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "À"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Á"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Â"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ã"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ä"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Å"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Æ"
+                ],
+                "result": "AE"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ç"
+                ],
+                "result": "C"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "È"
+                ],
+                "result": "E"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "É"
+                ],
+                "result": "E"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ê"
+                ],
+                "result": "E"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ë"
+                ],
+                "result": "E"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ì"
+                ],
+                "result": "I"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Í"
+                ],
+                "result": "I"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Î"
+                ],
+                "result": "I"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ï"
+                ],
+                "result": "I"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ñ"
+                ],
+                "result": "N"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ò"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ó"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 19,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ô"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 20,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Õ"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 21,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ö"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 22,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ø"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 23,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ù"
+                ],
+                "result": "U"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 24,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ú"
+                ],
+                "result": "U"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 25,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Û"
+                ],
+                "result": "U"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 26,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ü"
+                ],
+                "result": "U"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "removeAccentsUppercaseAccents",
+        "dataSet": 27,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ý"
+                ],
+                "result": "Y"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Café"
+                ],
+                "result": "cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "CAFÉ"
+                ],
+                "result": "cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "CaFÉ"
+                ],
+                "result": "cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Résumé"
+                ],
+                "result": "resume"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "RÉSUMÉ"
+                ],
+                "result": "resume"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Naïve"
+                ],
+                "result": "naive"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "NAÏVE"
+                ],
+                "result": "naive"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Zürich"
+                ],
+                "result": "zurich"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ZÜRICH"
+                ],
+                "result": "zurich"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "München"
+                ],
+                "result": "munchen"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "MÜNCHEN"
+                ],
+                "result": "munchen"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ålesund"
+                ],
+                "result": "alesund"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ÅLESUND"
+                ],
+                "result": "alesund"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Øresund"
+                ],
+                "result": "oresund"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsMixedCaseWords",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ØRESUND"
+                ],
+                "result": "oresund"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "HELLO"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "WORLD"
+                ],
+                "result": "world"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ABC123"
+                ],
+                "result": "abc123"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "TEST!"
+                ],
+                "result": "test!"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "HELLO CAFÉ"
+                ],
+                "result": "hello cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ÀBCD EFGH"
+                ],
+                "result": "abcd efgh"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "TEST123 RÉSUMÉ"
+                ],
+                "result": "test123 resume"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    {
+                        "bytes": "fffec380"
+                    }
+                ],
+                "result": {
+                    "bytes": "fffe61"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNegativeFlow",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "À\u0000\u0001"
+                ],
+                "result": "a\u0000\u0001"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsNullInput",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    null
+                ],
+                "result": null
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "À la carte"
+                ],
+                "result": "a la carte"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Café-Restaurant"
+                ],
+                "result": "cafe-restaurant"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ÉDITION SPÉCIALE"
+                ],
+                "result": "edition speciale"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Hôtel de luxe"
+                ],
+                "result": "hotel de luxe"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "UNIVERSITÉ DE PARIS"
+                ],
+                "result": "universite de paris"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Crème brûlée"
+                ],
+                "result": "creme brulee"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsSentences",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "CHÂTEAU D'YQUEM"
+                ],
+                "result": "chateau d'yquem"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "À"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Á"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Â"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ã"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ä"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Å"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Æ"
+                ],
+                "result": "ae"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ç"
+                ],
+                "result": "c"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "È"
+                ],
+                "result": "e"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "É"
+                ],
+                "result": "e"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ê"
+                ],
+                "result": "e"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ë"
+                ],
+                "result": "e"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ì"
+                ],
+                "result": "i"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Í"
+                ],
+                "result": "i"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Î"
+                ],
+                "result": "i"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ï"
+                ],
+                "result": "i"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ñ"
+                ],
+                "result": "n"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ò"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ó"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 19,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ô"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 20,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Õ"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 21,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ö"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 22,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ø"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 23,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ù"
+                ],
+                "result": "u"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 24,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ú"
+                ],
+                "result": "u"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 25,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Û"
+                ],
+                "result": "u"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 26,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ü"
+                ],
+                "result": "u"
+            }
+        ]
+    },
+    {
+        "testClass": "UppercaseAccentMappingBugFixTest",
+        "test": "searchWordsUppercaseAccents",
+        "dataSet": 27,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Ý"
+                ],
+                "result": "y"
+            }
+        ]
+    }
+]

@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  # The PHP library release whose golden files and tables this crate matches.
+  PHP_LIBRARY_REF: v3.0.2
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # rustup installs the toolchain that rust-toolchain.toml pins.
+      - run: cargo fmt --all --check
+      - run: cargo clippy --all-targets
+      - run: cargo test
+      - run: cargo doc --no-deps
+        env:
+          RUSTDOCFLAGS: -D warnings
+      - run: cargo package
+
+  php-parity:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.4', '8.5', '8.6']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: MarjovanLier/StringManipulation
+          ref: ${{ env.PHP_LIBRARY_REF }}
+          path: php-library
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: The golden files are the PHP library's
+        run: diff -r php-library/tests/Golden/fixtures tests/golden
+      - name: The mappings are the PHP library's
+        # The letter table comes from the PCRE2 that PHP links, which differs between builds, so
+        # this compares the generated mappings only.
+        run: |
+          php tools/generate.php php-library > generated.rs
+          mappings() { sed -n '/^use crate::mapping/,/^\/\/\/ The inclusive code point/p' "$1"; }
+          diff <(mappings generated.rs) <(mappings src/tables.rs)
+      - name: Generated inputs give PHP's results
+        env:
+          STRINGMANIPULATION_PHP: ${{ github.workspace }}/php-library
+        run: |
+          for seed in 1 2 3 4; do
+            STRINGMANIPULATION_SEED=$seed cargo test --test e2e_php_parity -- --nocapture
+          done

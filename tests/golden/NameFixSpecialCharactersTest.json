@@ -1,0 +1,394 @@
+[
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "maría josé garcía rodríguez"
+                ],
+                "result": "Maria Jose Garcia Rodriguez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "josé maría de la cruz santos"
+                ],
+                "result": "Jose Maria de la Cruz Santos"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "johannes van der van de berg"
+                ],
+                "result": "Johannes van der van de Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "pieter van den van der saar"
+                ],
+                "result": "Pieter van den van der Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "seán o'brien macarthur"
+                ],
+                "result": "Sean O'brien MacArthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mary mcdonald o'sullivan"
+                ],
+                "result": "Mary McDonald O'sullivan"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "dr. smith"
+                ],
+                "result": "Dr Smith"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "prof. van der waals"
+                ],
+                "result": "Prof van der Waals"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "complexRealWorldNames",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "von und zu mcdonald-o'brien jr."
+                ],
+                "result": "von Und Zu McDonald-O'brien Jr "
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith2"
+                ],
+                "result": "Smith2"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "john3rd"
+                ],
+                "result": "John3rd"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macbeth4"
+                ],
+                "result": "MacBeth4"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "john iii"
+                ],
+                "result": "John Iii"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "william iv"
+                ],
+                "result": "William Iv"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith jr"
+                ],
+                "result": "Smith Jr"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "jones sr"
+                ],
+                "result": "Jones Sr"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "a1b2c3"
+                ],
+                "result": "A1b2c3"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith&jones"
+                ],
+                "result": "Smith&jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "namesWithNumbersAndSpecialChars",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o-brien"
+                ],
+                "result": "O-Brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "numericInputs",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "123"
+                ],
+                "result": "123"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "numericInputs",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "12345"
+                ],
+                "result": "12345"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "numericInputs",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "0"
+                ],
+                "result": "0"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "numericInputs",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "999999"
+                ],
+                "result": "999999"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "specialCharacterInputs",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "!@#$%"
+                ],
+                "result": "!@#$%"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "specialCharacterInputs",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "& ()"
+                ],
+                "result": "& ()"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "specialCharacterInputs",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "[]{}"
+                ],
+                "result": "[]{}"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "specialCharacterInputs",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "+=/-"
+                ],
+                "result": "+=/-"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixSpecialCharactersTest",
+        "test": "specialCharacterInputs",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "~`^"
+                ],
+                "result": "~`^"
+            }
+        ]
+    }
+]

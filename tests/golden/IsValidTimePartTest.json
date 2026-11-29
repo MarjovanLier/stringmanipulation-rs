@@ -1,0 +1,275 @@
+[
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 2,
+                        "day": 30,
+                        "hour": 12,
+                        "minute": 30,
+                        "second": 45
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": 25,
+                        "minute": 30,
+                        "second": 45
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": 12,
+                        "minute": 60,
+                        "second": 45
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 2,
+                        "day": 29,
+                        "hour": 12,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 0,
+                        "day": 15,
+                        "hour": 12,
+                        "minute": 30,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 13,
+                        "day": 15,
+                        "hour": 12,
+                        "minute": 30,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": -1,
+                        "minute": 30,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": 12,
+                        "minute": -1,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": 24,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "invalidParts",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": 12,
+                        "minute": 30,
+                        "second": 60
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "validParts",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 9,
+                        "day": 6,
+                        "hour": 12,
+                        "minute": 30,
+                        "second": 45
+                    }
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "validParts",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2024,
+                        "month": 2,
+                        "day": 29,
+                        "hour": 0,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "validParts",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 12,
+                        "day": 31,
+                        "hour": 23,
+                        "minute": 59,
+                        "second": 59
+                    }
+                ],
+                "result": true
+            }
+        ]
+    }
+]

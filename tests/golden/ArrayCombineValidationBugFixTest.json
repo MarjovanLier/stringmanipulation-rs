@@ -1,0 +1,436 @@
+[
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "concurrentCallsNegativeFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café0"
+                ],
+                "result": "cafe0"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé0"
+                ],
+                "result": "resume0"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café1"
+                ],
+                "result": "cafe1"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé1"
+                ],
+                "result": "resume1"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café2"
+                ],
+                "result": "cafe2"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé2"
+                ],
+                "result": "resume2"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café3"
+                ],
+                "result": "cafe3"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé3"
+                ],
+                "result": "resume3"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café4"
+                ],
+                "result": "cafe4"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé4"
+                ],
+                "result": "resume4"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café5"
+                ],
+                "result": "cafe5"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé5"
+                ],
+                "result": "resume5"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café6"
+                ],
+                "result": "cafe6"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé6"
+                ],
+                "result": "resume6"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café7"
+                ],
+                "result": "cafe7"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé7"
+                ],
+                "result": "resume7"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café8"
+                ],
+                "result": "cafe8"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé8"
+                ],
+                "result": "resume8"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café9"
+                ],
+                "result": "cafe9"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "résumé9"
+                ],
+                "result": "resume9"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "correctArraySizesHappyFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "a"
+                ],
+                "result": "a"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "a"
+                ],
+                "result": "a"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ab"
+                ],
+                "result": "ab"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ab"
+                ],
+                "result": "ab"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "abc"
+                ],
+                "result": "abc"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "abc"
+                ],
+                "result": "abc"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café résumé naïve"
+                ],
+                "result": "cafe resume naive"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "café résumé naïve"
+                ],
+                "result": "cafe resume naive"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "àáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäå"
+                ],
+                "result": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "àáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäåàáâãäå"
+                ],
+                "result": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "edgeCasesNegativeFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    null
+                ],
+                "result": null
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "!@#$%"
+                ],
+                "result": "! #$%"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "!@#$%"
+                ],
+                "result": "!@#$%"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "mismatchedArraysNegativeFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "café"
+                ],
+                "result": "cafe"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "café"
+                ],
+                "result": "cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "preventsFatalErrorsNegativeFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "àáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüý"
+                ],
+                "result": "aaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuy"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "àáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüýàáâãäåæçèéêëìíîïñòóôõöøùúûüý"
+                ],
+                "result": "aaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuyaaaaaaaeceeeeiiiinoooooouuuuy"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "àáxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxéè"
+                ],
+                "result": "aaxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxee"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "àáxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxéè"
+                ],
+                "result": "aaxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxee"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "àxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàx"
+                ],
+                "result": "axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxax"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "àxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàxàx"
+                ],
+                "result": "axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxax"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "staticCachingHappyFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Café"
+                ],
+                "result": "cafe"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Résumé"
+                ],
+                "result": "resume"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Café"
+                ],
+                "result": "Cafe"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Résumé"
+                ],
+                "result": "Resume"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "validationHappyFlow",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Café"
+                ],
+                "result": "cafe"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Café"
+                ],
+                "result": "Cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "validationHappyFlow",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Résumé"
+                ],
+                "result": "resume"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Résumé"
+                ],
+                "result": "Resume"
+            }
+        ]
+    },
+    {
+        "testClass": "ArrayCombineValidationBugFixTest",
+        "test": "validationHappyFlow",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Naïve"
+                ],
+                "result": "naive"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Naïve"
+                ],
+                "result": "Naive"
+            }
+        ]
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "testClass": "CriticalBugFixIntegrationTest",
+        "test": "bothFixesIntegrationHappyFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "À"
+                ],
+                "result": "a"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ÀÁÇ"
+                ],
+                "result": "aac"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÀÁÇ"
+                ],
+                "result": "AAC"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Café À la CARTE"
+                ],
+                "result": "cafe a la carte"
+            }
+        ]
+    },
+    {
+        "testClass": "CriticalBugFixIntegrationTest",
+        "test": "bothFixesIntegrationNegativeFlow",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "Àxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+                ],
+                "result": "axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Àxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+                ],
+                "result": "Axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "ÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇ"
+                ],
+                "result": "aacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaac"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇÀÁÇ"
+                ],
+                "result": "AACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAAC"
+            },
+            {
+                "method": "searchWords",
+                "arguments": [
+                    "À\u0000\u0001\u0002Ç"
+                ],
+                "result": "a\u0000\u0001\u0002c"
+            },
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "À\u0000\u0001\u0002Ç"
+                ],
+                "result": "A\u0000\u0001\u0002C"
+            }
+        ]
+    }
+]

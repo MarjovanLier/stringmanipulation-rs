@@ -1,0 +1,1948 @@
+[
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "garcía"
+                ],
+                "result": "Garcia"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "GARCÍA"
+                ],
+                "result": "Garcia"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "rodríguez"
+                ],
+                "result": "Rodriguez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "martínez"
+                ],
+                "result": "Martinez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "lópez"
+                ],
+                "result": "Lopez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "pérez"
+                ],
+                "result": "Perez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "sánchez"
+                ],
+                "result": "Sanchez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "gómez"
+                ],
+                "result": "Gomez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "françois"
+                ],
+                "result": "Francois"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "andré"
+                ],
+                "result": "Andre"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "rené"
+                ],
+                "result": "Rene"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "josé"
+                ],
+                "result": "Jose"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "müller"
+                ],
+                "result": "Muller"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "MÜLLER"
+                ],
+                "result": "Muller"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "björn"
+                ],
+                "result": "Bjorn"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "garcía-müller"
+                ],
+                "result": "Garcia-Muller"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "françois-rodriguez"
+                ],
+                "result": "Francois-Rodriguez"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de la tòrré"
+                ],
+                "result": "de la Torre"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "accentedNames",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "josé maría"
+                ],
+                "result": "Jose Maria"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'brien"
+                ],
+                "result": "O'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "O'BRIEN"
+                ],
+                "result": "O'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'connor"
+                ],
+                "result": "O'connor"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'donnell"
+                ],
+                "result": "O'donnell"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'hara"
+                ],
+                "result": "O'hara"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'malley"
+                ],
+                "result": "O'malley"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'neill"
+                ],
+                "result": "O'neill"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'reilly"
+                ],
+                "result": "O'reilly"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'sullivan"
+                ],
+                "result": "O'sullivan"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "d'artagnan"
+                ],
+                "result": "D'artagnan"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "d'angelo"
+                ],
+                "result": "D'angelo"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "dell'arte"
+                ],
+                "result": "Dell'arte"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'brien-o'connor"
+                ],
+                "result": "O'brien-O'connor"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "apostropheNames",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "jean-d'arc"
+                ],
+                "result": "Jean-D'arc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van lier"
+                ],
+                "result": "van Lier"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "VAN LIER"
+                ],
+                "result": "van Lier"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der saar"
+                ],
+                "result": "van der Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "VAN DER SAAR"
+                ],
+                "result": "van der Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van den berg"
+                ],
+                "result": "van den Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van de berg"
+                ],
+                "result": "van de Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der berg"
+                ],
+                "result": "van der Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van den broek"
+                ],
+                "result": "van den Broek"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der waals"
+                ],
+                "result": "van der Waals"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de jong"
+                ],
+                "result": "de Jong"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "DE JONG"
+                ],
+                "result": "de Jong"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de wit"
+                ],
+                "result": "de Wit"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de boer"
+                ],
+                "result": "de Boer"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de vries"
+                ],
+                "result": "de Vries"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "den uyl"
+                ],
+                "result": "den Uyl"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "ter haar"
+                ],
+                "result": "Ter Haar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "te kamp"
+                ],
+                "result": "Te Kamp"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der van der saar"
+                ],
+                "result": "van der van der Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "dutchPrefixes",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de van der berg"
+                ],
+                "result": "de van der Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "le blanc"
+                ],
+                "result": "le Blanc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "LE BLANC"
+                ],
+                "result": "le Blanc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "la fontaine"
+                ],
+                "result": "la Fontaine"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "les bernard"
+                ],
+                "result": "Les Bernard"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "du pont"
+                ],
+                "result": "du Pont"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "des jardins"
+                ],
+                "result": "des Jardins"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "frenchPrefixes",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de la fontaine"
+                ],
+                "result": "de la Fontaine"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "germanPrefixes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "von neumann"
+                ],
+                "result": "von Neumann"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "germanPrefixes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "VON NEUMANN"
+                ],
+                "result": "von Neumann"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "germanPrefixes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "zu guttenberg"
+                ],
+                "result": "Zu Guttenberg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "germanPrefixes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "von und zu liechtenstein"
+                ],
+                "result": "von Und Zu Liechtenstein"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith-jones"
+                ],
+                "result": "Smith-Jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "SMITH-JONES"
+                ],
+                "result": "Smith-Jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "taylor-brown"
+                ],
+                "result": "Taylor-Brown"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "wilson-davis"
+                ],
+                "result": "Wilson-Davis"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith-jones-williams"
+                ],
+                "result": "Smith-Jones-Williams"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der saar-mcdonald"
+                ],
+                "result": "van der Saar-McDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macdonald-smith"
+                ],
+                "result": "MacDonald-Smith"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith-mcdonald"
+                ],
+                "result": "Smith-McDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macarthur-jones-brown"
+                ],
+                "result": "MacArthur-Jones-Brown"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van lier-de jong"
+                ],
+                "result": "van Lier-de Jong"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de la hoya-santos"
+                ],
+                "result": "de la Hoya-Santos"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "hyphenatedNames",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der saar-mcdonald-o'brien"
+                ],
+                "result": "van der Saar-McDonald-O'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de la hoya"
+                ],
+                "result": "de la Hoya"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "DE LA HOYA"
+                ],
+                "result": "de la Hoya"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de la cruz"
+                ],
+                "result": "de la Cruz"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "del rio"
+                ],
+                "result": "Del Rio"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de los santos"
+                ],
+                "result": "de Los Santos"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de las torres"
+                ],
+                "result": "de Las Torres"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "di caprio"
+                ],
+                "result": "Di Caprio"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "da silva"
+                ],
+                "result": "Da Silva"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "della croce"
+                ],
+                "result": "Della Croce"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "degli antoni"
+                ],
+                "result": "Degli Antoni"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "dos santos"
+                ],
+                "result": "Dos Santos"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "ibericPrefixes",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "das neves"
+                ],
+                "result": "Das Neves"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "nowak"
+                ],
+                "result": "Nowak"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "kowalski"
+                ],
+                "result": "Kowalski"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "petrova"
+                ],
+                "result": "Petrova"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "zhang"
+                ],
+                "result": "Zhang"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "wang"
+                ],
+                "result": "Wang"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "li"
+                ],
+                "result": "Li"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "suzuki"
+                ],
+                "result": "Suzuki"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "tanaka"
+                ],
+                "result": "Tanaka"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "al-rashid"
+                ],
+                "result": "Al-Rashid"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "bin hamad"
+                ],
+                "result": "Bin Hamad"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "abdul rahman"
+                ],
+                "result": "Abdul Rahman"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "andersen"
+                ],
+                "result": "Andersen"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "larsson"
+                ],
+                "result": "Larsson"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "eriksson"
+                ],
+                "result": "Eriksson"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith-tanaka"
+                ],
+                "result": "Smith-Tanaka"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "internationalNames",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "garcia-andersen"
+                ],
+                "result": "Garcia-Andersen"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "nullInput",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    null
+                ],
+                "result": null
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macarthur"
+                ],
+                "result": "MacArthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "MACARTHUR"
+                ],
+                "result": "MacArthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macbeth"
+                ],
+                "result": "MacBeth"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "maccallum"
+                ],
+                "result": "MacCallum"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macdonald"
+                ],
+                "result": "MacDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macgregor"
+                ],
+                "result": "MacGregor"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "machale"
+                ],
+                "result": "MacHale"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macintosh"
+                ],
+                "result": "MacIntosh"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macjones"
+                ],
+                "result": "MacJones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mackenzie"
+                ],
+                "result": "MacKenzie"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "maclean"
+                ],
+                "result": "MacLean"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macmillan"
+                ],
+                "result": "MacMillan"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macneil"
+                ],
+                "result": "MacNeil"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macpherson"
+                ],
+                "result": "MacPherson"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macqueen"
+                ],
+                "result": "MacQueen"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macrae"
+                ],
+                "result": "MacRae"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcdonald"
+                ],
+                "result": "McDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "MCDONALD"
+                ],
+                "result": "McDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcbride"
+                ],
+                "result": "McBride"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 19,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mccallum"
+                ],
+                "result": "McCallum"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 20,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcdermott"
+                ],
+                "result": "McDermott"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 21,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcgregor"
+                ],
+                "result": "McGregor"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 22,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mckenzie"
+                ],
+                "result": "McKenzie"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 23,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mclean"
+                ],
+                "result": "McLean"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 24,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcmillan"
+                ],
+                "result": "McMillan"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 25,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcneil"
+                ],
+                "result": "McNeil"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 26,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcpherson"
+                ],
+                "result": "McPherson"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 27,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mac donald"
+                ],
+                "result": "Mac Donald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 28,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mc donald"
+                ],
+                "result": "Mc Donald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 29,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mac arthur"
+                ],
+                "result": "Mac Arthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 30,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mc arthur"
+                ],
+                "result": "Mc Arthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 31,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "MacArthur"
+                ],
+                "result": "MacArthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 32,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "McArthur"
+                ],
+                "result": "McArthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 33,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mAcArThUr"
+                ],
+                "result": "MacArthur"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixComprehensiveTest",
+        "test": "scottishIrishPrefixes",
+        "dataSet": 34,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mCaRtHuR"
+                ],
+                "result": "McArthur"
+            }
+        ]
+    }
+]

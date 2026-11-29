@@ -1,0 +1,1220 @@
+[
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "josé maría"
+                ],
+                "result": "Jose Maria"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "noël"
+                ],
+                "result": "Noel"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "björk"
+                ],
+                "result": "Bjork"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "façade"
+                ],
+                "result": "Facade"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "antonín"
+                ],
+                "result": "Antonin"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "françois"
+                ],
+                "result": "Francois"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "østberg"
+                ],
+                "result": "Ostberg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "škoda"
+                ],
+                "result": "Skoda"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "žiga"
+                ],
+                "result": "Ziga"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "dé la cruz"
+                ],
+                "result": "de la Cruz"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "ván der waals"
+                ],
+                "result": "van der Waals"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mác donald"
+                ],
+                "result": "Mac Donald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "josé-müller"
+                ],
+                "result": "Jose-Muller"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "andré-björn"
+                ],
+                "result": "Andre-Bjorn"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "café-naïve"
+                ],
+                "result": "Cafe-Naive"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "resume"
+                ],
+                "result": "Resume"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "expose"
+                ],
+                "result": "Expose"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "complexDiacritics",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "naive"
+                ],
+                "result": "Naive"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "repeatedSegments",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "a                                                                                                    b"
+                ],
+                "result": "A B"
+            },
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van                                                  der                                                  saar"
+                ],
+                "result": "van der Saar"
+            },
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-mác-dónald"
+                ],
+                "result": "Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Mac-Donald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "'brien"
+                ],
+                "result": "'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith‛jones"
+                ],
+                "result": "Smith‛jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name...test"
+                ],
+                "result": "Name Test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith\u2014\u2014jones"
+                ],
+                "result": "Smith\u2014\u2014jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "test\u2013\u2013name"
+                ],
+                "result": "Test\u2013\u2013name"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "\"name\""
+                ],
+                "result": "\"name\""
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "«name»"
+                ],
+                "result": "«name»"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "‹name›"
+                ],
+                "result": "‹name›"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith‐jones"
+                ],
+                "result": "Smith‐jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith‑jones"
+                ],
+                "result": "Smith‑jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smith⸗jones"
+                ],
+                "result": "Smith⸗jones"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o`brien"
+                ],
+                "result": "O`brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o´brien"
+                ],
+                "result": "O´brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "uncommonPunctuation",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o′brien"
+                ],
+                "result": "O′brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "café"
+                ],
+                "result": "Cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "naïve"
+                ],
+                "result": "Naive"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "résumé"
+                ],
+                "result": "Resume"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "Müller"
+                ],
+                "result": "Muller"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "Mu\\u0308ller"
+                ],
+                "result": "Mu\\u0308ller"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "john💕smith"
+                ],
+                "result": "John💕smith"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "test✓name"
+                ],
+                "result": "Test✓name"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name★test"
+                ],
+                "result": "Name★test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\u200etest"
+                ],
+                "result": "Name\u200etest"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\u200ftest"
+                ],
+                "result": "Name\u200ftest"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "𝒋𝒐𝒉𝒏"
+                ],
+                "result": "𝒋𝒐𝒉𝒏"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "𝔰𝔪𝔦𝔱𝔥"
+                ],
+                "result": "𝔰𝔪𝔦𝔱𝔥"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "ｊｏｈｎ"
+                ],
+                "result": "ｊｏｈｎ"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "ＳＭＩＴＨ"
+                ],
+                "result": "ＳＭＩＴＨ"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "αλεξανδρος"
+                ],
+                "result": "αλεξανδρος"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "йван"
+                ],
+                "result": "йван"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "jo\\u200Bhn"
+                ],
+                "result": "Jo\\u200bhn"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unicodeEdgeCases",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "smi\\u200Cth"
+                ],
+                "result": "Smi\\u200cth"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\\u00A0test"
+                ],
+                "result": "Name\\u00a0test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\\u2002test"
+                ],
+                "result": "Name\\u2002test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\\u2003test"
+                ],
+                "result": "Name\\u2003test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\\u2009test"
+                ],
+                "result": "Name\\u2009test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\\u200Atest"
+                ],
+                "result": "Name\\u200atest"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\\u3000test"
+                ],
+                "result": "Name\\u3000test"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van\\u00A0der\\u00A0saar"
+                ],
+                "result": "van\\u00a0der\\u00a0saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de\\u2002la\\u2002hoya"
+                ],
+                "result": "de\\u2002la\\u2002hoya"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van\t der \tsaar"
+                ],
+                "result": "van\t der \tSaar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mac\t\tdonald"
+                ],
+                "result": "Mac\t\tDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\u000btest"
+                ],
+                "result": "Name\u000bTest"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualSpacing",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name\ftest"
+                ],
+                "result": "Name\fTest"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "j.r.r. tolkien"
+                ],
+                "result": "J R R Tolkien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "e.e. cummings"
+                ],
+                "result": "E E Cummings"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "f.d.r. roosevelt"
+                ],
+                "result": "F D R Roosevelt"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "john smith ii"
+                ],
+                "result": "John Smith Ii"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mary jones 3rd"
+                ],
+                "result": "Mary Jones 3rd"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "robert brown iv"
+                ],
+                "result": "Robert Brown Iv"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "x æ a-xii"
+                ],
+                "result": "X Ae A-Xii"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "pilot inspektor"
+                ],
+                "result": "Pilot Inspektor"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "audio science"
+                ],
+                "result": "Audio Science"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mclovin"
+                ],
+                "result": "McLovin"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "lemonjello"
+                ],
+                "result": "Lemonjello"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "orangejello"
+                ],
+                "result": "Orangejello"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "running bear"
+                ],
+                "result": "Running Bear"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "sitting bull"
+                ],
+                "result": "Sitting Bull"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "red cloud"
+                ],
+                "result": "Red Cloud"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "armstrong"
+                ],
+                "result": "Armstrong"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "strongbow"
+                ],
+                "result": "Strongbow"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "goldsmith"
+                ],
+                "result": "Goldsmith"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "blackwood"
+                ],
+                "result": "Blackwood"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 19,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "newcastle"
+                ],
+                "result": "Newcastle"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 20,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "manchester"
+                ],
+                "result": "Manchester"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 21,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "edinburgh"
+                ],
+                "result": "Edinburgh"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesTest",
+        "test": "unusualValidFormats",
+        "dataSet": 22,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "cambridge"
+                ],
+                "result": "Cambridge"
+            }
+        ]
+    }
+]

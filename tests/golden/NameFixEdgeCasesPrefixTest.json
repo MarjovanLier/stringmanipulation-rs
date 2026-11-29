@@ -1,0 +1,961 @@
+[
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcdonald's restaurant"
+                ],
+                "result": "McDonald's Restaurant"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'reilly publishing"
+                ],
+                "result": "O'reilly Publishing"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der waals equation"
+                ],
+                "result": "van der Waals Equation"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "café rené"
+                ],
+                "result": "Cafe Rene"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "chez françois"
+                ],
+                "result": "Chez Francois"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "casa de la cultura"
+                ],
+                "result": "Casa de la Cultura"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "prof. van der berg"
+                ],
+                "result": "Prof van der Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "dr. o'malley"
+                ],
+                "result": "Dr O'malley"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "sir macdonald"
+                ],
+                "result": "Sir MacDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "new amsterdam"
+                ],
+                "result": "New Amsterdam"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "san francisco"
+                ],
+                "result": "San Francisco"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "las vegas"
+                ],
+                "result": "Las Vegas"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "los angeles"
+                ],
+                "result": "Los Angeles"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macbeth"
+                ],
+                "result": "MacBeth"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "machete"
+                ],
+                "result": "MacHete"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vacuum"
+                ],
+                "result": "Vacuum"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "historicalProblems",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcintosh"
+                ],
+                "result": "McIntosh"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mác dónald-o'brien"
+                ],
+                "result": "Mac Donald-O'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vân dẻr śãar"
+                ],
+                "result": "van Dẻr Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vañ dér vån dëns çafé"
+                ],
+                "result": "van der van Dens Cafe"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mac123-donald&sons"
+                ],
+                "result": "Mac123-Donald&sons"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van2der3saar"
+                ],
+                "result": "Van2der3saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'brien-d'arcy-macdonald"
+                ],
+                "result": "O'brien-D'arcy-MacDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "d'angelo-o'sullivan-van der berg"
+                ],
+                "result": "D'angelo-O'sullivan-van der Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mAcDoNaLd-vAn DeR sAaR"
+                ],
+                "result": "MacDonald-van der Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "O'bRiEn-De La HoYa"
+                ],
+                "result": "O'brien-de la Hoya"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "VAN\\u00A0DER\\u00A0SAAR-MCDONALD"
+                ],
+                "result": "van\\u00a0der\\u00a0saar-McDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "multipleEdgeConditions",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "DE\\u2002LA\\u2002HOYA-O'BRIEN"
+                ],
+                "result": "de\\u2002la\\u2002hoya-O'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "performanceWithEdgeCases",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der ñáme"
+                ],
+                "result": "van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der van der Name"
+            },
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacmacdónald"
+                ],
+                "result": "MacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacMacDonald"
+            },
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-o'brien-smith"
+                ],
+                "result": "O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-O'brien-Smith"
+            },
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "VAN DER CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-CAFÉ-MÜLLER-O'BRIEN"
+                ],
+                "result": "van der Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Cafe-Muller-O'brien"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mac a"
+                ],
+                "result": "Mac A"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mc a"
+                ],
+                "result": "Mc A"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van a"
+                ],
+                "result": "van A"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de a"
+                ],
+                "result": "de A"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name mac"
+                ],
+                "result": "Name Mac"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name mc"
+                ],
+                "result": "Name Mc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name van"
+                ],
+                "result": "Name van"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "name de"
+                ],
+                "result": "Name de"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mac123"
+                ],
+                "result": "Mac123"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mc456"
+                ],
+                "result": "Mc456"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van789"
+                ],
+                "result": "Van789"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van 789"
+                ],
+                "result": "van 789"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "MAC donald"
+                ],
+                "result": "Mac Donald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "MC donald"
+                ],
+                "result": "Mc Donald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "VAN der saar"
+                ],
+                "result": "van der Saar"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "DE la hoya"
+                ],
+                "result": "de la Hoya"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macaroni"
+                ],
+                "result": "MacAroni"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vacuum"
+                ],
+                "result": "Vacuum"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixBoundaries",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "rude"
+                ],
+                "result": "Rude"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "machine"
+                ],
+                "result": "MacHine"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macaw"
+                ],
+                "result": "MacAw"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mace"
+                ],
+                "result": "MacE"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mackenzie"
+                ],
+                "result": "MacKenzie"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macadamia"
+                ],
+                "result": "MacAdamia"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcdonalds"
+                ],
+                "result": "McDonalds"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcdonnell"
+                ],
+                "result": "McDonnell"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mccarthy"
+                ],
+                "result": "McCarthy"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vancouver"
+                ],
+                "result": "Vancouver"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vanilla"
+                ],
+                "result": "Vanilla"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "vandal"
+                ],
+                "result": "Vandal"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 11,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van morrison"
+                ],
+                "result": "van Morrison"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 12,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van halen"
+                ],
+                "result": "van Halen"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 13,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "design"
+                ],
+                "result": "Design"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 14,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "development"
+                ],
+                "result": "Development"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 15,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de facto"
+                ],
+                "result": "de Facto"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 16,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de niro"
+                ],
+                "result": "de Niro"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 17,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "van de van der berg"
+                ],
+                "result": "van de van der Berg"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixEdgeCasesPrefixTest",
+        "test": "prefixCollisions",
+        "dataSet": 18,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "de la de los santos"
+                ],
+                "result": "de la de Los Santos"
+            }
+        ]
+    }
+]

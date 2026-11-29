@@ -1,0 +1,476 @@
+[
+    {
+        "testClass": "StrReplaceTest",
+        "test": "emptySubjectAndSearch",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "a",
+                    "b",
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "emptySubjectAndSearch",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "",
+                    "x",
+                    "abc"
+                ],
+                "result": "abc"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchLengthBoundaries",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "x",
+                    "y",
+                    "xxx"
+                ],
+                "result": "yyy"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchLengthBoundaries",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "",
+                    "y",
+                    "xxx"
+                ],
+                "result": "xxx"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchLengthBoundaries",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "xx",
+                    "yy",
+                    "xxx"
+                ],
+                "result": "yyx"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchShapes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "a"
+                    ],
+                    [
+                        "b"
+                    ],
+                    "apple"
+                ],
+                "result": "bpple"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchShapes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "",
+                    "x",
+                    "apple"
+                ],
+                "result": "apple"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchShapes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "pp",
+                    "tt",
+                    "apple"
+                ],
+                "result": "attle"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchShapes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "p",
+                    "t",
+                    "apple"
+                ],
+                "result": "attle"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "singleAndDoubleCharacter",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "a",
+                    "z",
+                    "banana"
+                ],
+                "result": "bznznz"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "singleAndDoubleCharacter",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "an",
+                    "z",
+                    "banana"
+                ],
+                "result": "bzza"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "strReplace",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "pineapple",
+                    "banana",
+                    "I love apple."
+                ],
+                "result": "I love apple."
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "strReplace",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "a",
+                    "b",
+                    "a"
+                ],
+                "result": "b"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "strReplace",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "H",
+                        "W"
+                    ],
+                    [
+                        "h",
+                        "w"
+                    ],
+                    "Helloworld"
+                ],
+                "result": "helloworld"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "strReplace",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "e",
+                    "x",
+                    "hello world"
+                ],
+                "result": "hxllo world"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "strReplace",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "H",
+                        "e",
+                        "W"
+                    ],
+                    [
+                        "h",
+                        "x",
+                        "w"
+                    ],
+                    "Hello World"
+                ],
+                "result": "hxllo world"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "strReplace",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "apple",
+                    "banana",
+                    "I love apple."
+                ],
+                "result": "I love banana."
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "stringAndArraySearchAgree",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "a",
+                    "c",
+                    "abababa"
+                ],
+                "result": "cbcbcbc"
+            },
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "a"
+                    ],
+                    [
+                        "c"
+                    ],
+                    "abababa"
+                ],
+                "result": "cbcbcbc"
+            },
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "a",
+                    "z",
+                    "abcabc"
+                ],
+                "result": "zbczbc"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchLists",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "a",
+                        "b"
+                    ],
+                    "z",
+                    "abc"
+                ],
+                "result": "zzc"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchLists",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "a",
+                        "b"
+                    ],
+                    [
+                        "1"
+                    ],
+                    "abc"
+                ],
+                "result": "1c"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "searchLists",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    [
+                        "a",
+                        "b"
+                    ],
+                    [
+                        "b",
+                        "c"
+                    ],
+                    "ab"
+                ],
+                "result": "cc"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "byteEdgeCases",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "",
+                    "",
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "byteEdgeCases",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "a",
+                    "",
+                    "aaa"
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "byteEdgeCases",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "aa",
+                    "a",
+                    "aaaa"
+                ],
+                "result": "aa"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "byteEdgeCases",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    {
+                        "bytes": "ff"
+                    },
+                    "x",
+                    {
+                        "bytes": "61ff62"
+                    }
+                ],
+                "result": "axb"
+            }
+        ]
+    },
+    {
+        "testClass": "StrReplaceTest",
+        "test": "byteEdgeCases",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "strReplace",
+                "arguments": [
+                    "é",
+                    "e",
+                    "café"
+                ],
+                "result": "cafe"
+            }
+        ]
+    }
+]

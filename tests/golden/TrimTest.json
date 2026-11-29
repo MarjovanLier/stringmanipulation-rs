@@ -1,0 +1,263 @@
+[
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    " hello ",
+                    " \t\n\r\u0000\u000b"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "\thello\t",
+                    " \t\n\r\u0000\u000b"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "\nhello\n",
+                    " \t\n\r\u0000\u000b"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "[hello]",
+                    "[]"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "(hello)",
+                    "()"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "",
+                    " \t\n\r\u0000\u000b"
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trim",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "hello",
+                    "z"
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRanges",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "abcxcba",
+                    "a..c"
+                ],
+                "result": "x"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRanges",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "09x90",
+                    "0..9"
+                ],
+                "result": "x"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRanges",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "a.b.a",
+                    "a..b"
+                ],
+                "result": ".b."
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRanges",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "zaz",
+                    "a..z"
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRanges",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "\fhello\f",
+                    " \t\n\r\u0000\u000b"
+                ],
+                "result": "\fhello\f"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimBytes",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    {
+                        "bytes": "ff68656c6c6fff"
+                    },
+                    {
+                        "bytes": "ff"
+                    }
+                ],
+                "result": "hello"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimBytes",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "éxé",
+                    "é"
+                ],
+                "result": "x"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimBytes",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "x©",
+                    "é"
+                ],
+                "result": {
+                    "bytes": "78c2"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimBytes",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "",
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimBytes",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "hello",
+                    ""
+                ],
+                "result": "hello"
+            }
+        ]
+    }
+]

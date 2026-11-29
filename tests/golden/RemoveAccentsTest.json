@@ -1,0 +1,696 @@
+[
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "áéíóú"
+                ],
+                "result": "aeiou"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÁÉÍÓÚ"
+                ],
+                "result": "AEIOU"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÄëÖëÜë"
+                ],
+                "result": "AeOeUe"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Niño"
+                ],
+                "result": "Nino"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "côte d’Ivoire"
+                ],
+                "result": "cote d'Ivoire"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÀÁÂÃÄÅ"
+                ],
+                "result": "AAAAAA"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccents",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ABCDEF"
+                ],
+                "result": "ABCDEF"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ç"
+                ],
+                "result": "C"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ç"
+                ],
+                "result": "c"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ñ"
+                ],
+                "result": "N"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ñ"
+                ],
+                "result": "n"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ý"
+                ],
+                "result": "Y"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ý"
+                ],
+                "result": "y"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsConsonantsAndY",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÿ"
+                ],
+                "result": "y"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsDoubleSpaces",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "hello  world"
+                ],
+                "result": "hello world"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsDoubleSpaces",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "a  b  c  d"
+                ],
+                "result": "a b c d"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsLigatures",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Æ"
+                ],
+                "result": "AE"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsLigatures",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "æ"
+                ],
+                "result": "ae"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsLigatures",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Œ"
+                ],
+                "result": "OE"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsLigatures",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "œ"
+                ],
+                "result": "oe"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsLigatures",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ð"
+                ],
+                "result": "D"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsLigatures",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "côte d'Ivoire"
+                ],
+                "result": "cote d'Ivoire"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNegative",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNegative",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "12345"
+                ],
+                "result": "12345"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNegative",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "!@#$%"
+                ],
+                "result": "!@#$%"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNegative",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "abcdef"
+                ],
+                "result": "abcdef"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ä"
+                ],
+                "result": "A"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ä"
+                ],
+                "result": "a"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ö"
+                ],
+                "result": "O"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ö"
+                ],
+                "result": "o"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Ü"
+                ],
+                "result": "U"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ü"
+                ],
+                "result": "u"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsNordicGermanic",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ß"
+                ],
+                "result": "s"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "Café Français"
+                ],
+                "result": "Cafe Francais"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÀÁÂÃÄÅ"
+                ],
+                "result": "AAAAAA"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "àáâãäå"
+                ],
+                "result": "aaaaaa"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÉÈÊË"
+                ],
+                "result": "EEEE"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "éèêë"
+                ],
+                "result": "eeee"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÍÌÎÏ"
+                ],
+                "result": "IIII"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "íìîï"
+                ],
+                "result": "iiii"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÓÒÔÖÕØ"
+                ],
+                "result": "OOOOOO"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "óòôöõø"
+                ],
+                "result": "oooooo"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "ÚÙÛÜ"
+                ],
+                "result": "UUUU"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsVowels",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "úùûü"
+                ],
+                "result": "uuuu"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsByteEdgeCases",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    {
+                        "bytes": "c3"
+                    }
+                ],
+                "result": {
+                    "bytes": "c3"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsByteEdgeCases",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    {
+                        "bytes": "c3a9ff"
+                    }
+                ],
+                "result": {
+                    "bytes": "65ff"
+                }
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsByteEdgeCases",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "a  b"
+                ],
+                "result": "a b"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsByteEdgeCases",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    "a   b"
+                ],
+                "result": "a  b"
+            }
+        ]
+    },
+    {
+        "testClass": "RemoveAccentsTest",
+        "test": "removeAccentsByteEdgeCases",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "removeAccents",
+                "arguments": [
+                    ""
+                ],
+                "result": ""
+            }
+        ]
+    }
+]
