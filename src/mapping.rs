@@ -70,9 +70,12 @@ impl Mapping {
     /// True when a key of `length` bytes starts with `first`, so the lookup can skip the other
     /// lengths. Skipping is only a speed-up; the unit tests pin it.
     fn has_key(&self, first: u8, length: usize) -> bool {
+        // A length above 8 has no bit; a plain shift that far panics.
         length
             .checked_sub(1)
-            .is_some_and(|shift| (self.key_lengths(first) >> shift) & 1 == 1)
+            .and_then(|shift| u32::try_from(shift).ok())
+            .and_then(|shift| self.key_lengths(first).checked_shr(shift))
+            .is_some_and(|bits| bits & 1 == 1)
     }
 
     /// The replacement for the longest key at the start of `input`, whose first byte is
@@ -98,11 +101,258 @@ impl Mapping {
     }
 }
 
+/// The bytes of a key packed by `tools/generate.php`: `length` bytes, big-endian.
+#[cfg(any(test, kani))]
+fn key_byte(packed: u64, length: usize, index: usize) -> u8 {
+    let shift = 8 * (length - 1 - index);
+    u8::try_from((packed >> shift) & 0xFF).unwrap_or(0)
+}
+
+/// `strtr()` as its PHP documentation states it, with no index and no packing: at each
+/// offset, compare every key, take the longest that matches, and go on after it. Writes
+/// into `out` and returns the length written and whether any key matched.
+#[cfg(test)]
+fn naive_apply(mapping: &Mapping, input: &[u8], out: &mut [u8]) -> (usize, bool) {
+    let mut written = 0;
+    let mut matched = false;
+    let mut at = 0;
+    while at < input.len() {
+        let mut best: Option<(usize, &[u8])> = None;
+        for &(length, entries) in mapping.groups {
+            if at + length > input.len() || best.is_some_and(|(longest, _)| longest >= length) {
+                continue;
+            }
+            for &(packed, replacement) in entries {
+                let mut same = true;
+                let mut index = 0;
+                while same && index < length {
+                    same = input[at + index] == key_byte(packed, length, index);
+                    index += 1;
+                }
+                if same {
+                    best = Some((length, replacement));
+                }
+            }
+        }
+        if let Some((length, replacement)) = best {
+            for &byte in replacement {
+                out[written] = byte;
+                written += 1;
+            }
+            at += length;
+            matched = true;
+        } else {
+            out[written] = input[at];
+            written += 1;
+            at += 1;
+        }
+    }
+    (written, matched)
+}
+
+/// True when `mapping` is the shape `apply` relies on: groups longest first, each holding
+/// keys of its own length sorted strictly by packed key, and `lengths` holding exactly the
+/// lengths of the keys that start with each byte.
+#[cfg(test)]
+fn well_formed(mapping: &Mapping) -> bool {
+    let mut lengths = [0_u8; 256];
+    let mut previous_length = usize::MAX;
+    for &(length, entries) in mapping.groups {
+        if length == 0 || length > 8 || length >= previous_length {
+            return false;
+        }
+        previous_length = length;
+        let mut previous_key = None;
+        for &(packed, _) in entries {
+            if previous_key.is_some_and(|key| key >= packed)
+                || (length < 8 && packed >> (8 * length) != 0)
+            {
+                return false;
+            }
+            previous_key = Some(packed);
+            lengths[usize::from(key_byte(packed, length, 0))] |= 1 << (length - 1);
+        }
+    }
+    lengths == mapping.lengths
+}
+
+/// The length bits for `CASES`: keys start with `a` (lengths 1, 2 and 3) and `b` (1).
+#[cfg(any(test, kani))]
+const fn case_lengths() -> [u8; 256] {
+    let mut lengths = [0; 256];
+    lengths[0x61] = 0b111;
+    lengths[0x62] = 0b001;
+    lengths
+}
+
+/// A hand mapping with the cases `strtr()` must get right: keys that overlap at one offset
+/// ("abb", "ab", "a"), a replacement that holds a key ("b" gives "ab"), and an empty
+/// replacement ("abb" gives "").
+#[cfg(any(test, kani))]
+const CASES: Mapping = Mapping {
+    lengths: case_lengths(),
+    groups: &[
+        (3, &[(0x0061_6262, b"")]),
+        (2, &[(0x6162, b"X")]),
+        (1, &[(0x61, b"Y"), (0x62, b"ab")]),
+    ],
+};
+
+#[cfg(kani)]
+mod proofs {
+    use std::borrow::Cow;
+
+    use super::{CASES, Mapping, key_byte};
+
+    // No proof of `apply` as a whole: with `CASES`, one symbolic byte took the solver past
+    // 1 GB once a match copies into the owned buffer, while `longest_key` alone (52 MB) and
+    // `apply` without keys (255 MB) finish. The proofs below cover those two parts; the unit
+    // tests compare `apply` with `naive_apply` on every input of 2 bytes or fewer for each
+    // table, and on every string of up to 7 bytes from `abx` for `CASES`.
+
+    /// `longest_key` on `N` symbolic bytes gives the replacement of the longest key of
+    /// `CASES` at the start, and the input after that key, or nothing when none matches.
+    fn check_longest_key<const N: usize>() {
+        let input: [u8; N] = kani::any();
+        let Some(&first) = input.first() else {
+            return;
+        };
+        let mut best: Option<(usize, &[u8])> = None;
+        for &(length, entries) in CASES.groups {
+            for &(packed, replacement) in entries {
+                let mut same = length <= N;
+                let mut index = 0;
+                while same && index < length {
+                    same = input[index] == key_byte(packed, length, index);
+                    index += 1;
+                }
+                if same && best.is_none_or(|(longest, _)| length > longest) {
+                    best = Some((length, replacement));
+                }
+            }
+        }
+        let found = CASES.longest_key(first, &input);
+        kani::cover!(
+            best.is_some_and(|(length, _)| length == 3),
+            "the longest key"
+        );
+        assert_eq!(found.is_some(), best.is_some());
+        if let (Some((replacement, after)), Some((length, expected))) = (found, best) {
+            assert_eq!(replacement, expected);
+            assert_eq!(after.len(), N - length);
+        }
+    }
+
+    macro_rules! longest_key_proofs {
+        ($($name:ident = $length:literal unwind $unwind:literal;)+) => {
+            $(
+                #[doc = concat!("`check_longest_key` for ", stringify!($length), " bytes.")]
+                #[kani::proof]
+                #[kani::unwind($unwind)]
+                #[kani::solver(kissat)]
+                fn $name() {
+                    check_longest_key::<$length>();
+                }
+            )+
+        };
+    }
+
+    longest_key_proofs! {
+        longest_key_1 = 1 unwind 5;
+        longest_key_2 = 2 unwind 5;
+        longest_key_3 = 3 unwind 5;
+        longest_key_4 = 4 unwind 6;
+    }
+
+    /// For every input of 4 bytes or fewer, `apply` with a mapping that has no keys borrows
+    /// the input unchanged. Bound: 4 bytes.
+    #[kani::proof]
+    #[kani::unwind(6)]
+    #[kani::solver(kissat)]
+    fn apply_without_keys_borrows() {
+        let buffer: [u8; 4] = kani::any();
+        let length: usize = kani::any();
+        kani::assume(length <= 4);
+        let input = &buffer[..length];
+        let mapping = Mapping {
+            lengths: [0; 256],
+            groups: &[],
+        };
+        let result = mapping.apply(input);
+        kani::cover!(length == 4, "four bytes");
+        assert!(
+            matches!(result, Cow::Borrowed(borrowed) if borrowed.as_ptr() == input.as_ptr() && borrowed.len() == length)
+        );
+    }
+
+    /// For every length table, first byte and length, `has_key` is true exactly when the
+    /// length is 1 to 8 and its bit is set. No bound.
+    #[kani::proof]
+    fn has_key_reads_one_bit_per_length() {
+        let mapping = Mapping {
+            lengths: kani::any(),
+            groups: &[],
+        };
+        let first: u8 = kani::any();
+        let length: usize = kani::any();
+        let bits = mapping.lengths[usize::from(first)];
+        let expected = (1..=8).contains(&length) && (bits >> (length - 1)) & 1 == 1;
+        kani::cover!(expected && length == 8, "the longest key length");
+        assert_eq!(mapping.has_key(first, length), expected);
+    }
+
+    // The shape of the generated tables is concrete data, so the unit test
+    // `every_table_matches_strtr_on_every_input_of_two_bytes_or_fewer` checks it with
+    // `well_formed`; the same check as a proof took the solver past 1 GB.
+}
+
 #[cfg(test)]
 mod tests {
     use std::borrow::Cow;
 
-    use super::Mapping;
+    use super::{CASES, Mapping, naive_apply, well_formed};
+    use crate::tables;
+
+    #[test]
+    fn apply_matches_strtr_on_every_short_string_of_the_case_bytes() {
+        // `CASES` has keys made of `a` and `b`; `x` stands for a byte that starts no key.
+        assert!(well_formed(&CASES));
+        let mut out = [0_u8; 32];
+        let mut inputs: Vec<Vec<u8>> = vec![Vec::new()];
+        for _ in 0..7 {
+            let longer: Vec<Vec<u8>> = inputs
+                .iter()
+                .filter(|input| input.len() == inputs.last().map_or(0, Vec::len))
+                .flat_map(|input| {
+                    b"abx"
+                        .iter()
+                        .map(move |&byte| [input.as_slice(), &[byte]].concat())
+                })
+                .collect();
+            for input in &longer {
+                let (written, matched) = naive_apply(&CASES, input, &mut out);
+                let result = CASES.apply(input);
+                assert_eq!(&*result, &out[..written], "{input:?}");
+                assert_eq!(matches!(result, Cow::Borrowed(_)), !matched, "{input:?}");
+            }
+            inputs.extend(longer);
+        }
+    }
+
+    #[test]
+    fn every_table_matches_strtr_on_every_input_of_two_bytes_or_fewer() {
+        let mut out = [0_u8; 64];
+        for table in [&tables::SEARCH_WORDS, &tables::ACCENTS, &tables::UTF8_ANSI] {
+            assert!(well_formed(table));
+            for high in 0..=u16::MAX {
+                let pair = high.to_be_bytes();
+                for input in [&pair[..1], &pair[..]] {
+                    let (written, _) = naive_apply(table, input, &mut out);
+                    assert_eq!(&*table.apply(input), &out[..written], "{input:02X?}");
+                }
+            }
+        }
+    }
 
     /// The length bits for a mapping whose keys start with `a` (lengths 1 and 2) and `b` (1).
     const fn lengths() -> [u8; 256] {
@@ -153,5 +403,8 @@ mod tests {
         assert!(!MAPPING.has_key(b'a', 3));
         assert!(!MAPPING.has_key(b'x', 1));
         assert!(!MAPPING.has_key(b'a', 0));
+        // Kani found that a length above 8 shifted the u8 bits too far and panicked.
+        assert!(!MAPPING.has_key(b'a', 9));
+        assert!(!MAPPING.has_key(b'a', usize::MAX));
     }
 }
