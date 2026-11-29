@@ -10,6 +10,8 @@ results as PHP, byte for byte.
 - Two APIs: `&str` functions at the crate root, and the same functions for bytes in
   `stringmanipulation::bytes`, which also accept invalid UTF-8 as PHP does.
 - Functions that often change nothing return `Cow` and borrow their input then.
+- Tested against the PHP library with golden files, a differential test and mutation testing,
+  and checked further with formal proofs (Kani and Verus) and fuzz tests (cargo-fuzz).
 
 ```rust
 use stringmanipulation::{DateFormat, is_valid_date, name_fix, remove_accents, search_words};
@@ -75,6 +77,18 @@ generated inputs ──> tools/oracle.php (PHP) ──┐
 - **Mutation**: CI runs `cargo mutants` and fails when a mutant survives. A case that a
   surviving mutant revealed goes into the PHP library as a unit test and golden case, so both
   ports check it.
+- **Formal proofs**: Kani proofs sit in a `#[cfg(kani)] mod proofs` beside each module's tests.
+  Each one checks a function against a plain reference model for every input up to a stated
+  size, and that it cannot panic or overflow there. Verus proofs in `verus/` cover the calendar
+  maths for every day count, as checked copies: `tests/verus_copies.rs` fails when a copy
+  differs from `src/date.rs`. The proofs run locally with `scripts/prove.sh`, which caps solver
+  memory and time and runs one proof at a time; they are not part of CI.
+- **Fuzzing**: `fuzz/` holds cargo-fuzz targets, one per public function, outside the
+  published crate. Each target checks that the function does not panic, that the `&str` and
+  byte APIs agree, and that the result matches the reference models; a differential target
+  replays its inputs against PHP. Fuzzing runs locally, not in CI.
+- A proof counterexample or a fuzz finding that PHP can observe goes into the PHP library as
+  a unit test and golden case, as a surviving mutant does.
 
 ## Tables
 

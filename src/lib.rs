@@ -4,7 +4,8 @@
 //!
 //! The functions at the crate root take and return `&str`. The [`bytes`] module has the same
 //! functions for bytes, which also accept invalid UTF-8 and give PHP's result for it byte for
-//! byte. Every call in the PHP library's golden files replays against both.
+//! byte. Every call in the PHP library's golden files replays against both. Formal proofs (Kani
+//! and Verus) and fuzz tests check the functions beyond those cases; the README lists them.
 //!
 //! ```
 //! use stringmanipulation::{name_fix, remove_accents, search_words};
