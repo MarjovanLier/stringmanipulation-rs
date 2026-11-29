@@ -227,9 +227,10 @@ mod proofs {
             }
         }
         let found = CASES.longest_key(first, &input);
+        // The longest key is 3 bytes, so a shorter input reaches only a key of its own length.
         kani::cover!(
-            best.is_some_and(|(length, _)| length == 3),
-            "the longest key"
+            best.is_some_and(|(length, _)| length == N.min(3)),
+            "the longest key the input can hold"
         );
         assert_eq!(found.is_some(), best.is_some());
         if let (Some((replacement, after)), Some((length, expected))) = (found, best) {

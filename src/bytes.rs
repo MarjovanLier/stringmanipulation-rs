@@ -520,7 +520,16 @@ mod proofs {
             }
         }
         let result = str_replace(&search, &replace, &subject);
-        kani::cover!(found, "the search found");
+        // A search that is empty or longer than the subject can never be found; there the
+        // interesting case is a subject that comes back unchanged.
+        kani::cover!(
+            if S == 0 || S > N {
+                N > 0 && !found
+            } else {
+                found
+            },
+            "the search found, or a subject kept"
+        );
         assert_eq!(result.len(), written);
         let mut index = 0;
         while index < written {
@@ -588,7 +597,11 @@ mod proofs {
     fn check_prefix_run<const N: usize>() {
         let text: [u8; N] = kani::any();
         let run = prefix_run(&text);
-        kani::cover!(run.is_some(), "a run");
+        // A prefix needs 2 bytes, so a shorter input can only have no run.
+        kani::cover!(
+            if N >= 2 { run.is_some() } else { run.is_none() },
+            "a run, or none in fewer than 2 bytes"
+        );
         assert_eq!(run.as_ref().map(|&(_, end)| end), regex_run_end(&text, 0));
         if let Some((starts, end)) = run {
             let mut unit = 0;
