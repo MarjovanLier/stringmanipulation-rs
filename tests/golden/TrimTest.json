@@ -308,5 +308,20 @@
                 "result": "x"
             }
         ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRepeatedCharacters",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "bxb",
+                    "ba..c"
+                ],
+                "result": "x"
+            }
+        ]
     }
 ]
