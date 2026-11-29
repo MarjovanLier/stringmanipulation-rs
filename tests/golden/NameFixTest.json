@@ -569,7 +569,7 @@
                 "arguments": [
                     "1mcdonald"
                 ],
-                "result": "1mc Donald"
+                "result": "1McDonald"
             }
         ]
     },
@@ -583,7 +583,7 @@
                 "arguments": [
                     "1macarthur"
                 ],
-                "result": "1mac Arthur"
+                "result": "1MacArthur"
             }
         ]
     },
@@ -756,6 +756,160 @@
                 "result": {
                     "bytes": "ff6d63646f6e616c64"
                 }
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcdonald-jmcx"
+                ],
+                "result": "McDonald-Jmcx"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "jmc"
+                ],
+                "result": "Jmc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "1mc"
+                ],
+                "result": "1Mc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mc"
+                ],
+                "result": "Mc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcvan"
+                ],
+                "result": "McVan"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "o'mcdonald"
+                ],
+                "result": "O'McDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mca"
+                ],
+                "result": "McA"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macy"
+                ],
+                "result": "MacY"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "mcmcdonald"
+                ],
+                "result": "McMcDonald"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "x-macmc"
+                ],
+                "result": "X-MacMc"
+            }
+        ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixPrefixPositions",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "macmac donald"
+                ],
+                "result": "MacMac Donald"
             }
         ]
     }

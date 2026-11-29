@@ -46,10 +46,8 @@ assert!(!is_valid_date("29-02-2023", &format));
 | `strReplace(string, array, ...)` is a `TypeError` | not expressible | The pairs API has no such shape. |
 | `isValidDate()` throws `ValueError` for a NUL byte in the date | `false` | A NUL byte cannot be part of a valid date. |
 
-`is_valid_date` equals PHP when PHP's default timezone is UTC, which is PHP's own default. In
-another timezone PHP also rejects the times that a daylight saving change skips, such as
-`2024-03-31 02:30:00` in `Europe/Amsterdam`. This crate has no timezone data and accepts them.
-Fields that a date format leaves out come from the current time in UTC, so
+`is_valid_date` and PHP (from 3.0.3) both read dates in UTC, whatever PHP's default timezone
+is. Fields that a date format leaves out come from the current time in UTC, so
 `is_valid_date("31", &DateFormat::new("d")?)` depends on the current month, as in PHP.
 
 ## How the port is tested

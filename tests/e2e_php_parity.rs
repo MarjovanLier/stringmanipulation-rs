@@ -341,8 +341,8 @@ fn rust_gives_php_results_for_generated_inputs() {
     let oracle = concat!(env!("CARGO_MANIFEST_DIR"), "/tools/oracle.php");
     let binary =
         std::env::var("STRINGMANIPULATION_PHP_BINARY").unwrap_or_else(|_| "php".to_owned());
-    // PHP warns on a malformed trim() range; the warning must not reach the JSON on stdout. The
-    // crate matches PHP under UTC, PHP's default timezone, whatever the local php.ini says.
+    // PHP warns on a malformed trim() range; the warning must not reach the JSON on stdout. PHP
+    // reads dates in UTC, so a default timezone with daylight saving must not change a result.
     let mut php = Command::new(binary)
         .args([
             "-d",
@@ -352,7 +352,7 @@ fn rust_gives_php_results_for_generated_inputs() {
             "-d",
             "xdebug.mode=off",
             "-d",
-            "date.timezone=UTC",
+            "date.timezone=Europe/Amsterdam",
         ])
         .args([oracle, &library])
         .stdin(Stdio::piped())

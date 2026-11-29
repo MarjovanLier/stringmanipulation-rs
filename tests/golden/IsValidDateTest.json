@@ -1245,5 +1245,47 @@
                 "result": false
             }
         ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "datesInUtc",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "2024-03-31 02:30:00"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "datesInUtc",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "2024-03-10 02:30:00"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "datesInUtc",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "2024-10-27 02:30:00"
+                ],
+                "result": true
+            }
+        ]
     }
 ]

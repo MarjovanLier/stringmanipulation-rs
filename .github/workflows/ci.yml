@@ -7,7 +7,7 @@ on:
 
 env:
   # The PHP library release whose golden files and tables this crate matches.
-  PHP_LIBRARY_REF: v3.0.2
+  PHP_LIBRARY_REF: v3.0.3
 
 jobs:
   check:

@@ -18,35 +18,6 @@ const PARTICLES: [&[u8]; 9] = [
 /// The delimiters after which PHP's `ucwords()` capitalises a letter.
 const WORD_DELIMITERS: ByteSet = ByteSet::of(b" \t\r\n\x0C\x0B");
 
-/// A surname prefix that [`name_fix`] splits off so that the letter after it is capitalised.
-#[derive(Debug)]
-struct Prefix {
-    /// The prefix in lowercase.
-    lower: &'static str,
-    /// The prefix with the space that splits it off.
-    spaced: &'static [u8],
-    /// The capitalised prefix with that space.
-    capital_spaced: &'static [u8],
-    /// The capitalised prefix.
-    capital: &'static [u8],
-}
-
-/// The prefixes in `nameFix()` order.
-const PREFIXES: [Prefix; 2] = [
-    Prefix {
-        lower: "mc",
-        spaced: b"mc ",
-        capital_spaced: b"Mc ",
-        capital: b"Mc",
-    },
-    Prefix {
-        lower: "mac",
-        spaced: b"mac ",
-        capital_spaced: b"Mac ",
-        capital: b"Mac",
-    },
-];
-
 /// The bytes that [`trim`] strips, read from a PHP `trim()` character list.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub struct ByteMask(ByteSet);
@@ -105,6 +76,7 @@ impl ByteMask {
 /// ```
 #[must_use]
 pub fn search_words(words: &[u8]) -> Cow<'_, [u8]> {
+    // Trimming first does not change the result, but it keeps a padded, normalised input borrowed.
     let mapped = tables::SEARCH_WORDS.apply(trim(words, ByteMask::DEFAULT));
     let collapsed = then(mapped, collapse_spaces);
 
@@ -117,13 +89,14 @@ pub fn search_words(words: &[u8]) -> Cow<'_, [u8]> {
 ///
 /// Converts `\uXXXX` escapes and accents to ASCII, trims, reduces runs of spaces to one,
 /// capitalises each word and each part of a hyphenated name, writes the particles van, von, de,
-/// den, der, des, du, la and le in lowercase, and capitalises the letter after a mc or mac prefix
-/// that no letter comes before.
+/// den, der, des, du, la and le in lowercase, and capitalises each mc or mac prefix that has no
+/// letter before it and no space after it, together with the letter after it.
 ///
 /// ```
 /// use stringmanipulation::bytes::name_fix;
 ///
 /// assert_eq!(name_fix(b"van der waals"), b"van der Waals");
+/// assert_eq!(name_fix(b"1mcdonald"), b"1McDonald");
 /// ```
 #[must_use]
 pub fn name_fix(last_name: &[u8]) -> Vec<u8> {
@@ -131,23 +104,9 @@ pub fn name_fix(last_name: &[u8]) -> Vec<u8> {
     let accentless = remove_accents(trim(&ansi, ByteMask::DEFAULT));
     let mut name = collapse_spaces(&accentless).to_ascii_lowercase();
 
-    // Both checks read the name before either prefix gets its space, as in nameFix().
-    let found: Vec<&Prefix> = PREFIXES
-        .iter()
-        .filter(|prefix| has_prefix_after_non_letter(&name, prefix.lower))
-        .collect();
-
-    // The added space makes the capitalisation reach the letter after the prefix; it goes below.
-    for prefix in &found {
-        name = str_replace(prefix.lower.as_bytes(), prefix.spaced, &name).into_owned();
-    }
-
     capitalise_words(&mut name);
     lowercase_particles(&mut name);
-
-    for prefix in &found {
-        name = str_replace(prefix.capital_spaced, prefix.capital, &name).into_owned();
-    }
+    capitalise_prefixes(&mut name);
 
     name
 }
@@ -253,8 +212,7 @@ pub const fn trim(mut string: &[u8], mask: ByteMask) -> &[u8] {
 }
 
 /// Checks that `date` is a real date and time written exactly in `format`, as `isValidDate()`
-/// does under PHP's default timezone, UTC. See [`crate::is_valid_date`] for the timezone and
-/// NUL byte rules.
+/// does, reading the date in UTC. See [`crate::is_valid_date`] for the NUL byte rule.
 ///
 /// ```
 /// use stringmanipulation::DateFormat;
@@ -295,22 +253,67 @@ fn collapse_spaces(input: &[u8]) -> Cow<'_, [u8]> {
     Cow::Owned(out)
 }
 
-/// True when `prefix` occurs with no letter before it and no space after it, as
-/// `preg_grep('#(?<!\p{L})mc(?! )#u', ...)` finds. Invalid UTF-8 never matches, as with PCRE's /u.
-fn has_prefix_after_non_letter(lower: &[u8], prefix: &str) -> bool {
-    let Ok(text) = str::from_utf8(lower) else {
-        return false;
+/// Capitalises each run of Mc and Mac prefixes and the ASCII letter after the run, as the
+/// pattern `#(?<!\p{L})((?:[Mm]a?c)+)(?! )([a-z]?)#u` in `nameFix()` does. Matching scans left to
+/// right and resumes after each match. Invalid UTF-8 fails the /u pattern, so nothing changes.
+fn capitalise_prefixes(name: &mut [u8]) {
+    let Ok(text) = str::from_utf8(name) else {
+        return;
     };
 
-    // The prefixes cannot overlap themselves, so non-overlapping matches find every start.
-    text.match_indices(prefix).any(|(at, _)| {
-        let space_after = text.as_bytes().get(at + prefix.len()) == Some(&b' ');
-        let letter_before = text
-            .get(..at)
-            .and_then(|before| before.chars().next_back())
-            .is_some_and(is_letter);
-        !space_after && !letter_before
-    })
+    let mut capitals = Vec::new();
+    let mut resume = 0;
+    let mut before = None;
+    for (at, character) in text.char_indices() {
+        if at >= resume
+            && !before.is_some_and(is_letter)
+            && let Some((starts, end)) = text.as_bytes().get(at..).and_then(prefix_run)
+        {
+            capitals.extend(starts.iter().map(|start| at + start));
+            resume = at + end;
+            if text
+                .as_bytes()
+                .get(resume)
+                .is_some_and(u8::is_ascii_lowercase)
+            {
+                capitals.push(resume);
+                resume += 1;
+            }
+        }
+
+        before = Some(character);
+    }
+
+    for at in capitals {
+        if let Some(byte) = name.get_mut(at) {
+            byte.make_ascii_uppercase();
+        }
+    }
+}
+
+/// The run of prefixes `(?:[Mm]a?c)+(?! )` at the start of `rest`: where each prefix starts and
+/// where the run ends. Like the regex, it gives back prefixes from the end until no space follows.
+fn prefix_run(rest: &[u8]) -> Option<(Vec<usize>, usize)> {
+    let mut prefixes: Vec<(usize, usize)> = Vec::new();
+    let mut end = 0;
+    while let Some(length) = match rest.get(end..) {
+        Some([b'M' | b'm', b'a', b'c', ..]) => Some(3),
+        Some([b'M' | b'm', b'c', ..]) => Some(2),
+        _ => None,
+    } {
+        prefixes.push((end, end + length));
+        end += length;
+    }
+
+    while let Some(&(_, run_end)) = prefixes.last() {
+        if rest.get(run_end) != Some(&b' ') {
+            return Some((prefixes.iter().map(|&(start, _)| start).collect(), run_end));
+        }
+
+        let _ = prefixes.pop();
+    }
+
+    None
 }
 
 /// True for a code point in Unicode general category L, from the PCRE2 table in [`tables::LETTERS`].

@@ -936,5 +936,17 @@
                 "result": ""
             }
         ]
+    },
+    {
+        "testClass": "Utf8AnsiTest",
+        "test": "utf8AnsiDefaultArgument",
+        "dataSet": null,
+        "calls": [
+            {
+                "method": "utf8Ansi",
+                "arguments": [],
+                "result": ""
+            }
+        ]
     }
 ]

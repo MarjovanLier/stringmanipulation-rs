@@ -1,0 +1,162 @@
+{
+  "benches/functions.rs": {
+    "mtime": 1795971233.9042668,
+    "ast_hash": "1db9befa273234d346e6fbf488840f55",
+    "semantic_hash": ""
+  },
+  "src/byte_set.rs": {
+    "mtime": 1795971213.2198622,
+    "ast_hash": "f392e9de9dedff8b048603be2af6faba",
+    "semantic_hash": ""
+  },
+  "src/bytes.rs": {
+    "mtime": 1795978949.1599748,
+    "ast_hash": "8fdfe571d8664c7b69d19949301ad8e0",
+    "semantic_hash": ""
+  },
+  "src/date.rs": {
+    "mtime": 1795972423.8454063,
+    "ast_hash": "43cbdd4d3ed7f887d0c9761b54447316",
+    "semantic_hash": ""
+  },
+  "src/golden.rs": {
+    "mtime": 1795978888.5122206,
+    "ast_hash": "6f5ad2b5108dc4334d2b88e0003df190",
+    "semantic_hash": ""
+  },
+  "src/lib.rs": {
+    "mtime": 1795978947.7083328,
+    "ast_hash": "b33cdb2a8e5ab12d5fa11d08c69715b6",
+    "semantic_hash": ""
+  },
+  "src/mapping.rs": {
+    "mtime": 1795972800.649217,
+    "ast_hash": "5d933258b44e09153549e08863733aba",
+    "semantic_hash": ""
+  },
+  "src/tables.rs": {
+    "mtime": 1795978681.0172317,
+    "ast_hash": "b2a828b6f990797216b69f5f5de15017",
+    "semantic_hash": ""
+  },
+  "tests/e2e_php_parity.rs": {
+    "mtime": 1795978952.2592742,
+    "ast_hash": "34f0412a9e0103bdc0f33e8b189e4468",
+    "semantic_hash": ""
+  },
+  "tests/feature_api.rs": {
+    "mtime": 1795972487.2275143,
+    "ast_hash": "6542cf15bd9d47400adf7b71e923826e",
+    "semantic_hash": ""
+  },
+  "tests/golden/ArrayCombineValidationBugFixTest.json": {
+    "mtime": 1795978680.5165148,
+    "ast_hash": "099a3a499f5cc453569ccc0c4e4be7c0",
+    "semantic_hash": ""
+  },
+  "tests/golden/CriticalBugFixIntegrationTest.json": {
+    "mtime": 1795978680.5169172,
+    "ast_hash": "f68d8f532f94c92acebcb473c6d7c93c",
+    "semantic_hash": ""
+  },
+  "tests/golden/IsValidDateTest.json": {
+    "mtime": 1795978680.5172758,
+    "ast_hash": "c94850fea3691438b56226167778d5b5",
+    "semantic_hash": ""
+  },
+  "tests/golden/IsValidTimePartTest.json": {
+    "mtime": 1795978680.5175352,
+    "ast_hash": "e1b6182a06ff6887a2850837ae8d5982",
+    "semantic_hash": ""
+  },
+  "tests/golden/MappingTablesTest.json": {
+    "mtime": 1795978680.5177035,
+    "ast_hash": "1ed2bb7afe962b036cc4fb5b19357096",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixComprehensiveTest.json": {
+    "mtime": 1795978680.517851,
+    "ast_hash": "f83666950e316608d0c9afb7ef55094c",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixEdgeCasesPrefixTest.json": {
+    "mtime": 1795978680.518105,
+    "ast_hash": "27cc7b09f7233774079c72bef588dfdc",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixEdgeCasesTest.json": {
+    "mtime": 1795978680.5183246,
+    "ast_hash": "3c6ea79e722484d604b08fd4ef5cb1cb",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixNegativeFlowStressTest.json": {
+    "mtime": 1795978680.5185745,
+    "ast_hash": "c5399293e20343bf40145fdddbaaf60b",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixNegativeFlowTest.json": {
+    "mtime": 1795978680.5187156,
+    "ast_hash": "04ea82ee78ace7a8cc33ef1536213161",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixSpecialCharactersTest.json": {
+    "mtime": 1795978680.5188637,
+    "ast_hash": "763c5b95e214bd50ce54df02ccb69c03",
+    "semantic_hash": ""
+  },
+  "tests/golden/NameFixTest.json": {
+    "mtime": 1795978680.5190885,
+    "ast_hash": "b04e2cb1d47253bb876472708c1efe5a",
+    "semantic_hash": ""
+  },
+  "tests/golden/RemoveAccentsTest.json": {
+    "mtime": 1795978680.519224,
+    "ast_hash": "fbe38888f2e0f863ea98071d41f7e567",
+    "semantic_hash": ""
+  },
+  "tests/golden/SearchWordsTest.json": {
+    "mtime": 1795978680.519502,
+    "ast_hash": "7e1e97e893354a397ee8df3b6fb21ba3",
+    "semantic_hash": ""
+  },
+  "tests/golden/StrReplaceTest.json": {
+    "mtime": 1795978680.5197737,
+    "ast_hash": "4db159249832a6fe51cd36192e0f6a0c",
+    "semantic_hash": ""
+  },
+  "tests/golden/TrimTest.json": {
+    "mtime": 1795978680.520042,
+    "ast_hash": "7b717289cb0c606fd9373e4dfed8336d",
+    "semantic_hash": ""
+  },
+  "tests/golden/UppercaseAccentMappingBugFixTest.json": {
+    "mtime": 1795978680.5202794,
+    "ast_hash": "69e8274d2b5e82de8894738174f1b8b4",
+    "semantic_hash": ""
+  },
+  "tests/golden/Utf8AnsiTest.json": {
+    "mtime": 1795978680.5204208,
+    "ast_hash": "3e38b692854d43ea9f0a92492a4fcc48",
+    "semantic_hash": ""
+  },
+  "tools/generate.php": {
+    "mtime": 1795975100.2577639,
+    "ast_hash": "1ed4475bda2bb29fcf2f077b24469e44",
+    "semantic_hash": ""
+  },
+  "tools/oracle.php": {
+    "mtime": 1795975098.8584669,
+    "ast_hash": "a4399418525a3a40fdf2f94fc834ded6",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1795978956.7194583,
+    "ast_hash": "48100617da4ea7d99e70cad096371ae5",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795978954.3698487,
+    "ast_hash": "1abd63d448cc9f2a55341d25ef79463a",
+    "semantic_hash": ""
+  }
+}

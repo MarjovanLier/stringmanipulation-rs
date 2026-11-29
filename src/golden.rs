@@ -115,7 +115,8 @@ fn replay(method: &str, arguments: &[Php]) -> Replay {
             bytes: Php::Null,
             text: Some(Php::Null),
         },
-        ("utf8Ansi", [Php::Null]) => Replay {
+        // PHP's utf8Ansi() defaults its argument to "", and null also gives "".
+        ("utf8Ansi", [] | [Php::Null]) => Replay {
             bytes: Php::Bytes(Vec::new()),
             text: Some(Php::Bytes(Vec::new())),
         },
@@ -215,7 +216,7 @@ fn replays_every_golden_call() {
         })
         .collect();
     files.sort();
-    assert_eq!(files.len(), 17, "one golden file per PHP unit test class");
+    assert_eq!(files.len(), 18, "one golden file per PHP unit test class");
 
     let (mut calls, mut text_calls, mut failures) = (0, 0, Vec::new());
     for file in &files {

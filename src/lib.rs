@@ -105,13 +105,14 @@ pub fn search_words(words: &str) -> Cow<'_, str> {
 ///
 /// Converts `\uXXXX` escapes and accents to ASCII, trims, reduces runs of spaces to one,
 /// capitalises each word and each part of a hyphenated name, writes the particles van, von, de,
-/// den, der, des, du, la and le in lowercase, and capitalises the letter after a mc or mac prefix
-/// that no letter comes before.
+/// den, der, des, du, la and le in lowercase, and capitalises each mc or mac prefix that has no
+/// letter before it and no space after it, together with the letter after it.
 ///
 /// ```
 /// use stringmanipulation::name_fix;
 ///
 /// assert_eq!(name_fix("mcdonald"), "McDonald");
+/// assert_eq!(name_fix("1mcdonald"), "1McDonald");
 /// assert_eq!(name_fix("VAN LIER"), "van Lier");
 /// ```
 #[must_use]
@@ -212,9 +213,8 @@ pub fn trim_chars(string: &str, mask: CharacterMask) -> &str {
 /// Checks that `date` is a real date and time written exactly in `format`, as `isValidDate()`
 /// does.
 ///
-/// The result equals PHP's when PHP's default timezone is UTC, which is PHP's own default. In
-/// another timezone PHP also rejects the times that a daylight saving change skips, such as
-/// `2024-03-31 02:30:00` in `Europe/Amsterdam`; this crate has no timezone data and accepts them.
+/// Both this crate and PHP (from version 3.0.3) read the date in UTC, whatever PHP's default
+/// timezone is, so a time that a daylight saving change skips elsewhere is valid.
 ///
 /// The fields that `format` leaves out come from the current time in UTC, so
 /// `is_valid_date("31", &DateFormat::new("d")?)` depends on the current month, as in PHP.
