@@ -323,5 +323,24 @@
                 "result": "x"
             }
         ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRepeatedCharacters",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    {
+                        "bytes": "807880"
+                    },
+                    {
+                        "bytes": "807e2e2e81"
+                    }
+                ],
+                "result": "x"
+            }
+        ]
     }
 ]

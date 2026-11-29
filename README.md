@@ -83,10 +83,10 @@ generated inputs ──> tools/oracle.php (PHP) ──┐
   maths for every day count, as checked copies: `tests/verus_copies.rs` fails when a copy
   differs from `src/date.rs`. The proofs run locally with `scripts/prove.sh`, which caps solver
   memory and time and runs one proof at a time; they are not part of CI.
-- **Fuzzing**: `fuzz/` holds cargo-fuzz targets, one per public function, outside the
-  published crate. Each target checks that the function does not panic, that the `&str` and
-  byte APIs agree, and that the result matches the reference models; a differential target
-  replays its inputs against PHP. Fuzzing runs locally, not in CI.
+- **Fuzzing**: `fuzz/` holds seven cargo-fuzz targets, outside the published crate, that
+  between them call every public function. Each target checks that nothing panics, that the
+  `&str` and byte APIs agree, and that the results match the reference models; a differential
+  target replays its inputs against PHP. Fuzzing runs locally, not in CI.
 - A proof counterexample or a fuzz finding that PHP can observe goes into the PHP library as
   a unit test and golden case, as a surviving mutant does.
 
@@ -94,26 +94,28 @@ generated inputs ──> tools/oracle.php (PHP) ──┐
 
 Run on 29 and 30 November 2026 on an Apple Silicon Mac, with Kani 0.68.0 (CBMC 6.11.0), Verus
 0.2026.11.22.1ce6a59 and cargo-fuzz 0.13.2. Each proof also failed when its function was
-broken on purpose. Time and memory are per proof, measured by `scripts/prove.sh`.
+broken on purpose. Time and memory are per proof (the largest of a function's harnesses),
+measured by `scripts/prove.sh` in one run of all 38 harnesses on the final code; every
+`kani::cover!` was satisfied.
 
 | Function | Proof | Bound | Time, solver peak |
 |---|---|---|---|
-| `ByteSet::with`, `with_range`, `contains` | Kani, against a `[bool; 256]` model | none | 2 s, 37 MB |
-| `ByteMask::new` | Kani, against PHP's `php_charmask()` loop | lists of 5 bytes or fewer | 8 s, 176 MB |
-| `bytes::trim` | Kani: the longest middle slice with both ends outside the mask | 6 bytes, any mask | 3 s, 277 MB |
-| `collapse_spaces` | Kani, against a model; borrows when nothing changes | 4 bytes | 18 s, 613 MB |
-| `bytes::str_replace` | Kani, against a scan by index; borrows when nothing is found | search 0 to 2 bytes, replacement 0 to 2, output 5 bytes or fewer | 66 s, 693 MB at most |
-| `prefix_run` | Kani, against a table of every parse of `(?:[Mm]a?c)+(?! )` | 4 bytes | 35 s, 816 MB |
-| `capitalise_words` | Kani, against a model | 6 bytes | 2 s, 29 MB |
-| `is_letter` | Kani: `LETTERS` is sorted and disjoint; unit test: every code point | none | 6 s, 129 MB |
-| `Mapping::has_key` | Kani | none | 1 s, 45 MB |
-| `Mapping::longest_key` | Kani, against every key of a hand mapping | 4 bytes | 5 s, 104 MB |
-| `Mapping::apply` without keys | Kani: borrows its input | 4 bytes | 14 s, 321 MB |
-| `days_in_month`, `is_valid_time_part` | Kani, against `checkdate()` | year 0 to 32768, other fields any | 2 s, 34 MB |
-| `number`, `two_digits` | Kani, against a digit loop | 5 bytes | 2 s, 79 MB |
-| `normalise` | Kani: gives a real date and time for every field a date can give, and keeps a real time | year 0 to 9999, fields 0 to 99 | 21 s, 82 MB |
-| `parse` | Kani: no panic, fields in range | one token, 4 bytes | 118 s, 678 MB |
-| `is_valid` | Kani: no panic or overflow for any current time (`write` stubbed) | one token, 2 bytes | 83 s, 767 MB |
+| `ByteSet::with`, `with_range`, `contains` | Kani, against a `[bool; 256]` model | none | 2 s, 35 MB |
+| `ByteMask::new` | Kani, against PHP's `php_charmask()` loop | lists of 5 bytes or fewer | 7 s, 177 MB |
+| `bytes::trim` | Kani: the longest middle slice with both ends outside the mask | 6 bytes, any mask | 3 s, 280 MB |
+| `collapse_spaces` | Kani, against a model; borrows when nothing changes | 4 bytes | 18 s, 587 MB |
+| `bytes::str_replace` | Kani, against a scan by index; borrows when nothing is found | search 0 to 2 bytes, replacement 0 to 2, output 5 bytes or fewer | 78 s, 646 MB |
+| `prefix_run` | Kani, against a table of every parse of `(?:[Mm]a?c)+(?! )` | 4 bytes | 33 s, 748 MB |
+| `capitalise_words` | Kani, against a model | 6 bytes | 1 s, 29 MB |
+| `is_letter` | Kani: `LETTERS` is sorted and disjoint; unit test: every code point | none | 6 s, 128 MB |
+| `Mapping::has_key` | Kani | none | 1 s, 39 MB |
+| `Mapping::longest_key` | Kani, against every key of a hand mapping | 4 bytes | 5 s, 103 MB |
+| `Mapping::apply` without keys | Kani: borrows its input | 4 bytes | 11 s, 313 MB |
+| `days_in_month`, `is_valid_time_part` | Kani, against `checkdate()` | year 0 to 32768, other fields any | 2 s, 38 MB |
+| `number`, `two_digits` | Kani, against a digit loop | 5 bytes | 3 s, 75 MB |
+| `normalise` | Kani: gives a real date and time for every field a date can give, and keeps a real time | year 0 to 9999, fields 0 to 99 | 18 s, 83 MB |
+| `parse` | Kani: no panic, fields in range | one token, 4 bytes | 60 s, 733 MB |
+| `is_valid` | Kani: no panic or overflow for any current time (`write` stubbed) | one token, 2 bytes | 83 s, 781 MB |
 | `days_from_civil`, `civil_from_days` | Verus: no overflow, real dates, and every day count comes back | every `i64` day up to `i64::MAX - 719468` | 3 s, 37 MB |
 
 Not proved, with the reason and what covers the function instead:
@@ -124,14 +126,16 @@ Not proved, with the reason and what covers the function instead:
 | `capitalise_prefixes` | `str::from_utf8` alone took 633 MB; 1 byte passed 1 GB | the `prefix_run` proof; fuzz target `name_fix` against the regex model |
 | `lowercase_particles` | the loop over 9 particles needs unwind 10; 2 bytes passed 1 GB | fuzz target `name_fix` against a word model |
 | `normalise` keeps every real date | a symbolic date passed 600 s; Verus did not finish the date round trip either | unit test: every date of years 1 to 32767 |
+| `write` | `format!` of one minute, on any real date and time, passed 1 GB in 10 s | the golden replay of every `isValidDate` case; fuzz target `php_differential` |
 | `&str` API equals the byte API | a symbolic string costs hundreds of MB; `str_replace` and `trim_chars` on 2 characters passed 1 GB | every fuzz target, on valid UTF-8; the golden replay of both APIs |
 
-Fuzzing, each target for 600 s with `-rss_limit_mb=1024`, seeded from the golden files:
+Fuzzing, each target for 600 s with `-rss_limit_mb=1024`, seeded from the golden files. The
+`name_fix`, `tables` and `php_differential` runs below also used `-max_len=1024`:
 
 | Target | Checks | Runs | Result |
 |---|---|---|---|
 | `search_words` | no run of spaces or padding; `collapse_spaces` against its model; both APIs | 112 million | clean |
-| `name_fix` | prefix and particle steps against their models; both APIs | 23 million | clean (with `-max_len=1024`; the first run reached the memory limit after 179 s through corpus growth, not one input) |
+| `name_fix` | prefix and particle steps against their models; both APIs | 23 million | clean (a first run without `-max_len` reached the memory limit after 179 s as the corpus grew; its saved input needs 41 MB alone) |
 | `tables` | each table's `apply` against `strtr()`; `remove_accents` and `utf8_ansi` in both APIs | 2.4 million | clean |
 | `str_replace` | `str_replace` and `str_replace_pairs` against a scan; borrowing; both APIs | 59 million | clean |
 | `trim` | `ByteMask::new` against `php_charmask()`; the longest middle slice; both APIs | 239 million | clean |

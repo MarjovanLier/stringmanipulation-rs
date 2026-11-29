@@ -627,6 +627,10 @@ mod proofs {
         assert_eq!(normalise(date), Some(date));
     }
 
+    // No proof for `write`: `format!` of one minute, on any real date and time and the one
+    // token `i`, took the solver past 1 GB in 10 s. The golden replay checks it on every PHP
+    // case that `is_valid_date` makes, and the fuzz target `php_differential` against PHP.
+
     /// A stand-in for `write`, whose `format!` calls took the solver past 1 GB. `write` holds
     /// no arithmetic that can overflow (`%` and `rem_euclid` by constants), so the proof below
     /// loses nothing about overflow; it does lose the comparison with the date.
