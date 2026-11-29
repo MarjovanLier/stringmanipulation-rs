@@ -102,52 +102,46 @@ impl Mapping {
 }
 
 /// The bytes of a key packed by `tools/generate.php`: `length` bytes, big-endian.
-#[cfg(any(test, kani))]
+#[cfg(any(test, kani, fuzzing))]
 fn key_byte(packed: u64, length: usize, index: usize) -> u8 {
     let shift = 8 * (length - 1 - index);
     u8::try_from((packed >> shift) & 0xFF).unwrap_or(0)
 }
 
 /// `strtr()` as its PHP documentation states it, with no index and no packing: at each
-/// offset, compare every key, take the longest that matches, and go on after it. Writes
-/// into `out` and returns the length written and whether any key matched.
-#[cfg(test)]
-fn naive_apply(mapping: &Mapping, input: &[u8], out: &mut [u8]) -> (usize, bool) {
-    let mut written = 0;
+/// offset, compare every key, take the longest that matches, and go on after it. Returns the
+/// result and whether any key matched.
+#[cfg(any(test, fuzzing))]
+pub(crate) fn naive_apply(mapping: &Mapping, input: &[u8]) -> (Vec<u8>, bool) {
+    let mut out = Vec::new();
     let mut matched = false;
-    let mut at = 0;
-    while at < input.len() {
+    let mut rest = input;
+    while let Some((&first, tail)) = rest.split_first() {
         let mut best: Option<(usize, &[u8])> = None;
         for &(length, entries) in mapping.groups {
-            if at + length > input.len() || best.is_some_and(|(longest, _)| longest >= length) {
+            let Some(key) = rest.get(..length) else {
                 continue;
-            }
+            };
             for &(packed, replacement) in entries {
-                let mut same = true;
-                let mut index = 0;
-                while same && index < length {
-                    same = input[at + index] == key_byte(packed, length, index);
-                    index += 1;
-                }
-                if same {
+                let same = key
+                    .iter()
+                    .enumerate()
+                    .all(|(index, &byte)| byte == key_byte(packed, length, index));
+                if same && best.is_none_or(|(longest, _)| length > longest) {
                     best = Some((length, replacement));
                 }
             }
         }
         if let Some((length, replacement)) = best {
-            for &byte in replacement {
-                out[written] = byte;
-                written += 1;
-            }
-            at += length;
+            out.extend_from_slice(replacement);
+            rest = rest.get(length..).unwrap_or_default();
             matched = true;
         } else {
-            out[written] = input[at];
-            written += 1;
-            at += 1;
+            out.push(first);
+            rest = tail;
         }
     }
-    (written, matched)
+    (out, matched)
 }
 
 /// True when `mapping` is the shape `apply` relies on: groups longest first, each holding
@@ -317,7 +311,6 @@ mod tests {
     fn apply_matches_strtr_on_every_short_string_of_the_case_bytes() {
         // `CASES` has keys made of `a` and `b`; `x` stands for a byte that starts no key.
         assert!(well_formed(&CASES));
-        let mut out = [0_u8; 32];
         let mut inputs: Vec<Vec<u8>> = vec![Vec::new()];
         for _ in 0..7 {
             let longer: Vec<Vec<u8>> = inputs
@@ -330,9 +323,9 @@ mod tests {
                 })
                 .collect();
             for input in &longer {
-                let (written, matched) = naive_apply(&CASES, input, &mut out);
+                let (expected, matched) = naive_apply(&CASES, input);
                 let result = CASES.apply(input);
-                assert_eq!(&*result, &out[..written], "{input:?}");
+                assert_eq!(&*result, expected.as_slice(), "{input:?}");
                 assert_eq!(matches!(result, Cow::Borrowed(_)), !matched, "{input:?}");
             }
             inputs.extend(longer);
@@ -341,14 +334,13 @@ mod tests {
 
     #[test]
     fn every_table_matches_strtr_on_every_input_of_two_bytes_or_fewer() {
-        let mut out = [0_u8; 64];
         for table in [&tables::SEARCH_WORDS, &tables::ACCENTS, &tables::UTF8_ANSI] {
             assert!(well_formed(table));
             for high in 0..=u16::MAX {
                 let pair = high.to_be_bytes();
                 for input in [&pair[..1], &pair[..]] {
-                    let (written, _) = naive_apply(table, input, &mut out);
-                    assert_eq!(&*table.apply(input), &out[..written], "{input:02X?}");
+                    let (expected, _) = naive_apply(table, input);
+                    assert_eq!(&*table.apply(input), expected.as_slice(), "{input:02X?}");
                 }
             }
         }

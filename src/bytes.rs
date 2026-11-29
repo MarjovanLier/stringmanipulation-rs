@@ -238,7 +238,7 @@ fn then<'a>(
 }
 
 /// Reduces each run of two or more spaces to one space, as `preg_replace('# {2,}#', ' ', ...)`.
-fn collapse_spaces(input: &[u8]) -> Cow<'_, [u8]> {
+pub(crate) fn collapse_spaces(input: &[u8]) -> Cow<'_, [u8]> {
     if !input.windows(2).any(|pair| pair == b"  ") {
         return Cow::Borrowed(input);
     }
@@ -256,7 +256,7 @@ fn collapse_spaces(input: &[u8]) -> Cow<'_, [u8]> {
 /// Capitalises each run of Mc and Mac prefixes and the ASCII letter after the run, as the
 /// pattern `#(?<!\p{L})((?:[Mm]a?c)+)(?! )([a-z]?)#u` in `nameFix()` does. Matching scans left to
 /// right and resumes after each match. Invalid UTF-8 fails the /u pattern, so nothing changes.
-fn capitalise_prefixes(name: &mut [u8]) {
+pub(crate) fn capitalise_prefixes(name: &mut [u8]) {
     let Ok(text) = str::from_utf8(name) else {
         return;
     };
@@ -291,7 +291,7 @@ fn capitalise_prefixes(name: &mut [u8]) {
 
 /// The run of prefixes `(?:[Mm]a?c)+(?! )` at the start of `rest`: where each prefix starts and
 /// where the run ends. Like the regex, it gives back prefixes from the end until no space follows.
-fn prefix_run(rest: &[u8]) -> Option<(Vec<usize>, usize)> {
+pub(crate) fn prefix_run(rest: &[u8]) -> Option<(Vec<usize>, usize)> {
     let mut prefixes: Vec<(usize, usize)> = Vec::new();
     let mut end = 0;
     while let Some(length) = match rest.get(end..) {
@@ -315,7 +315,7 @@ fn prefix_run(rest: &[u8]) -> Option<(Vec<usize>, usize)> {
 }
 
 /// True for a code point in Unicode general category L, from the PCRE2 table in [`tables::LETTERS`].
-fn is_letter(character: char) -> bool {
+pub(crate) fn is_letter(character: char) -> bool {
     let code = u32::from(character);
     tables::LETTERS
         .binary_search_by(|&(low, high)| {
@@ -346,7 +346,7 @@ fn capitalise_words(name: &mut [u8]) {
 
 /// Lowercases the first letter of a particle that stands as a whole word, as the `\b` patterns in
 /// `nameFix()` do. Without /u, a PCRE word character is ASCII `[A-Za-z0-9_]`.
-fn lowercase_particles(name: &mut [u8]) {
+pub(crate) fn lowercase_particles(name: &mut [u8]) {
     for word in name.split_mut(|&byte| !(byte.is_ascii_alphanumeric() || byte == b'_')) {
         if PARTICLES.contains(&&*word)
             && let Some(first) = word.first_mut()

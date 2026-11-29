@@ -1,0 +1,71 @@
+[package]
+name = "stringmanipulation-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+description = "cargo-fuzz targets for the stringmanipulation crate; not published."
+license = "MIT OR Apache-2.0"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4.10"
+serde_json = "1.0.154"
+stringmanipulation = { path = ".." }
+
+# Its own workspace, so the nightly fuzz build never joins the crate's stable build.
+[workspace]
+members = ["."]
+
+[lints.rust]
+unexpected_cfgs = { level = "deny", check-cfg = ['cfg(fuzzing)'] }
+
+[[bin]]
+name = "search_words"
+path = "fuzz_targets/search_words.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "name_fix"
+path = "fuzz_targets/name_fix.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "tables"
+path = "fuzz_targets/tables.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "str_replace"
+path = "fuzz_targets/str_replace.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "trim"
+path = "fuzz_targets/trim.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "is_valid_date"
+path = "fuzz_targets/is_valid_date.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "php_differential"
+path = "fuzz_targets/php_differential.rs"
+test = false
+doc = false
+bench = false

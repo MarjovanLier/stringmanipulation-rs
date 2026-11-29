@@ -9,9 +9,10 @@ repository = "https://github.com/MarjovanLier/stringmanipulation-rs"
 readme = "README.md"
 keywords = ["accents", "normalization", "names", "search", "php"]
 categories = ["text-processing", "value-formatting"]
-# Developer-only files: the PHP generator and oracle, and CI. The tests and golden files ship, so
-# `cargo test` runs on the published crate; the PHP parity test skips without PHP.
-exclude = [".github", "tools"]
+# Developer-only files: the PHP generator and oracle, CI, the fuzz crate and the proof script.
+# The tests, golden files and Verus copies ship, so `cargo test` runs on the published crate;
+# the PHP parity test skips without PHP.
+exclude = [".github", "tools", "fuzz", "scripts"]
 
 # No runtime dependencies: the PHP library has none either.
 [dependencies]
@@ -27,8 +28,9 @@ harness = false
 # As strict as the compiler and Clippy go. The library code may not panic: no unwrap, expect,
 # panic or indexing. Test code may, as clippy.toml allows.
 [lints.rust]
-# The Kani proofs sit behind cfg(kani); scripts/prove.sh runs them.
-unexpected_cfgs = { level = "deny", check-cfg = ['cfg(kani)'] }
+# The Kani proofs sit behind cfg(kani); scripts/prove.sh runs them. cargo-fuzz sets
+# cfg(fuzzing), which builds src/fuzzing.rs for the targets in fuzz/.
+unexpected_cfgs = { level = "deny", check-cfg = ['cfg(kani)', 'cfg(fuzzing)'] }
 missing_docs = "deny"
 unsafe_code = "forbid"
 unreachable_pub = "deny"

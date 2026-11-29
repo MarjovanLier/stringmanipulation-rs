@@ -21,6 +21,9 @@
 mod byte_set;
 pub mod bytes;
 mod date;
+#[cfg(fuzzing)]
+#[doc(hidden)]
+pub mod fuzzing;
 #[cfg(test)]
 mod golden;
 mod mapping;
@@ -234,6 +237,12 @@ pub fn trim_chars(string: &str, mask: CharacterMask) -> &str {
 pub fn is_valid_date(date: &str, format: &DateFormat) -> bool {
     bytes::is_valid_date(date.as_bytes(), format)
 }
+
+// No Kani proof that the `&str` functions equal the byte API: a symbolic string costs the
+// solver hundreds of MB through `str::from_utf8` or `String::push`, and `str_replace` with a
+// 1-character search and a 2-character subject, or `trim_chars` on 2 characters, passed 1 GB.
+// The fuzz targets compare the two APIs on every valid UTF-8 input they reach, and the golden
+// replay compares them on every PHP case.
 
 /// Turns the result of a byte function back into text.
 ///
