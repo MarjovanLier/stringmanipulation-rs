@@ -1,0 +1,5 @@
+# The Kani proofs sit behind cfg(kani) and src/fuzzing.rs behind cfg(fuzzing), which
+# `cargo test` never compiles, so a mutant in them can never be caught. scripts/prove.sh runs
+# the proofs, and cargo-fuzz builds the fuzzing module.
+exclude_re = ["proofs::"]
+exclude_globs = ["src/fuzzing.rs"]
