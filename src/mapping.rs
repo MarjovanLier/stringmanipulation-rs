@@ -117,21 +117,22 @@ pub(crate) fn naive_apply(mapping: &Mapping, input: &[u8]) -> (Vec<u8>, bool) {
     let mut matched = false;
     let mut rest = input;
     while let Some((&first, tail)) = rest.split_first() {
-        let mut best: Option<(usize, &[u8])> = None;
-        for &(length, entries) in mapping.groups {
-            let Some(key) = rest.get(..length) else {
-                continue;
-            };
-            for &(packed, replacement) in entries {
-                let same = key
+        // Every group is searched and the longest match taken, whatever order the groups have.
+        let best = mapping
+            .groups
+            .iter()
+            .filter_map(|&(length, entries)| {
+                let key = rest.get(..length)?;
+                entries
                     .iter()
-                    .enumerate()
-                    .all(|(index, &byte)| byte == key_byte(packed, length, index));
-                if same && best.is_none_or(|(longest, _)| length > longest) {
-                    best = Some((length, replacement));
-                }
-            }
-        }
+                    .find(|&&(packed, _)| {
+                        key.iter()
+                            .enumerate()
+                            .all(|(index, &byte)| byte == key_byte(packed, length, index))
+                    })
+                    .map(|&(_, replacement)| (length, replacement))
+            })
+            .max_by_key(|&(length, _)| length);
         if let Some((length, replacement)) = best {
             out.extend_from_slice(replacement);
             rest = rest.get(length..).unwrap_or_default();
