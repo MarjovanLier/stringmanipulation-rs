@@ -912,5 +912,19 @@
                 "result": "MacMac Donald"
             }
         ]
+    },
+    {
+        "testClass": "NameFixTest",
+        "test": "nameFixCharacterBeforePrefix",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "nameFix",
+                "arguments": [
+                    "zmcdonald"
+                ],
+                "result": "Zmcdonald"
+            }
+        ]
     }
 ]

@@ -75,4 +75,11 @@ mod tests {
         let members: Vec<u8> = (0..=u8::MAX).filter(|&byte| set.contains(byte)).collect();
         assert_eq!(members, [0x00, b'a', 0x7F, 0x80, 0xFE, 0xFF]);
     }
+
+    #[test]
+    fn adding_a_byte_twice_keeps_it() {
+        let set = ByteSet::of(b"aa\xFF\xFF").with(b'a').with(0xFF);
+        assert!(set.contains(b'a'));
+        assert!(set.contains(0xFF));
+    }
 }

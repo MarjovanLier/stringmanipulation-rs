@@ -261,23 +261,21 @@ fn capitalise_prefixes(name: &mut [u8]) {
         return;
     };
 
+    // The regex resumes after each match, but no match can start inside one anyway: every byte
+    // of a match, and the byte after it, follows a letter.
     let mut capitals = Vec::new();
-    let mut resume = 0;
     let mut before = None;
     for (at, character) in text.char_indices() {
-        if at >= resume
-            && !before.is_some_and(is_letter)
+        if !before.is_some_and(is_letter)
             && let Some((starts, end)) = text.as_bytes().get(at..).and_then(prefix_run)
         {
             capitals.extend(starts.iter().map(|start| at + start));
-            resume = at + end;
             if text
                 .as_bytes()
-                .get(resume)
+                .get(at + end)
                 .is_some_and(u8::is_ascii_lowercase)
             {
-                capitals.push(resume);
-                resume += 1;
+                capitals.push(at + end);
             }
         }
 

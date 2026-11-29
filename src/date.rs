@@ -227,9 +227,15 @@ pub(crate) fn is_valid(date: &[u8], format: &DateFormat, now: DateTime) -> bool 
         (now.hour, now.minute, now.second)
     };
 
+    // A month outside 1 to 12 carries into the year in PHP, so it never formats back as written.
+    let month = parsed.month.unwrap_or(now.month);
+    if !(1..=12).contains(&month) {
+        return false;
+    }
+
     let normalised = normalise(DateTime {
         year: parsed.year.unwrap_or(now.year),
-        month: parsed.month.unwrap_or(now.month),
+        month,
         day: parsed.day.unwrap_or(now.day),
         hour,
         minute,
@@ -353,13 +359,10 @@ fn two_digits(rest: &mut &[u8]) -> Option<i64> {
     )
 }
 
-/// Carries seconds into minutes, minutes into hours, hours into days and months into years, and
-/// moves days across month ends, as PHP does with 31 April or hour 24.
+/// Carries seconds into minutes, minutes into hours and hours into days, and moves days across
+/// month ends, as PHP does with 31 April or hour 24. The month is already 1 to 12.
 const fn normalise(date: DateTime) -> DateTime {
-    let month_index = date.month - 1;
-    let year = date.year + month_index.div_euclid(12);
-    let month = month_index.rem_euclid(12) + 1;
-    let days = days_from_civil(year, month, 1) + date.day - 1;
+    let days = days_from_civil(date.year, date.month, 1) + date.day - 1;
 
     from_unix_seconds(days * 86_400 + date.hour * 3600 + date.minute * 60 + date.second)
 }
@@ -394,7 +397,7 @@ fn write(date: DateTime, format: &DateFormat) -> Vec<u8> {
             Token::DayUnpadded => date.day.to_string(),
             Token::Month => format!("{:02}", date.month),
             Token::MonthUnpadded => date.month.to_string(),
-            Token::Year if date.year < 0 => format!("-{:04}", -date.year),
+            // A year below 1 fails checkdate() whatever it formats as, so it needs no sign.
             Token::Year => format!("{:04}", date.year),
             Token::YearTwoDigits => format!("{:02}", date.year.rem_euclid(100)),
             Token::Hour => format!("{:02}", date.hour),
@@ -476,6 +479,15 @@ mod tests {
 
     fn valid(date: &str, format: &str, now: DateTime) -> bool {
         is_valid(date.as_bytes(), &DateFormat::new(format).unwrap(), now)
+    }
+
+    #[test]
+    fn one_time_field_sets_the_others_to_zero() {
+        // NOW is 16:32:23, so a time field taken from NOW instead of 0 would not come back.
+        assert!(valid("05", "H", NOW));
+        assert!(valid("05", "i", NOW));
+        assert!(valid("05", "s", NOW));
+        assert!(valid("05 00", "i s", NOW));
     }
 
     #[test]

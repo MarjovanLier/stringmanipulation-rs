@@ -7,7 +7,7 @@ on:
 
 env:
   # The PHP library release whose golden files and tables this crate matches.
-  PHP_LIBRARY_REF: v3.0.3
+  PHP_LIBRARY_REF: v3.0.4
 
 jobs:
   check:
@@ -22,6 +22,24 @@ jobs:
         env:
           RUSTDOCFLAGS: -D warnings
       - run: cargo package
+
+  mutants:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-mutants
+      - name: Every mutant is caught
+        # cargo-mutants exits 2 when a mutant is missed and 3 when one only times out. A timeout
+        # is a mutant that loops forever, which the test run stops, so it counts as caught.
+        run: |
+          status=0
+          cargo mutants --no-shuffle || status=$?
+          if [ "$status" -ne 0 ] && [ "$status" -ne 3 ]; then
+            cat mutants.out/missed.txt
+            exit "$status"
+          fi
 
   php-parity:
     runs-on: ubuntu-latest

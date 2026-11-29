@@ -67,18 +67,26 @@ impl Mapping {
         self.lengths.get(usize::from(byte)).copied().unwrap_or(0)
     }
 
+    /// True when a key of `length` bytes starts with `first`, so the lookup can skip the other
+    /// lengths. Skipping is only a speed-up; the unit tests pin it.
+    fn has_key(&self, first: u8, length: usize) -> bool {
+        length
+            .checked_sub(1)
+            .is_some_and(|shift| (self.key_lengths(first) >> shift) & 1 == 1)
+    }
+
     /// The replacement for the longest key at the start of `input`, whose first byte is
     /// `first`, and the input after the key.
     fn longest_key<'a>(&self, first: u8, input: &'a [u8]) -> Option<(&'static [u8], &'a [u8])> {
-        let lengths = self.key_lengths(first);
         self.groups
             .iter()
-            .filter(|&&(length, _)| length >= 1 && (lengths >> (length - 1)) & 1 == 1)
+            .filter(|&&(length, _)| self.has_key(first, length))
             .find_map(|&(length, entries)| {
                 let (key, after) = input.split_at_checked(length)?;
+                // The shift leaves the low byte zero, so adding the next byte packs it.
                 let packed = key
                     .iter()
-                    .fold(0, |packed, &byte| (packed << 8) | u64::from(byte));
+                    .fold(0, |packed, &byte| (packed << 8) + u64::from(byte));
                 let found = entries
                     .binary_search_by_key(&packed, |&(entry, _)| entry)
                     .ok()?;
@@ -134,5 +142,16 @@ mod tests {
     fn input_without_keys_stays_borrowed() {
         assert!(matches!(MAPPING.apply(b"xyz"), Cow::Borrowed(b"xyz")));
         assert!(matches!(MAPPING.apply(b""), Cow::Borrowed(b"")));
+    }
+
+    #[test]
+    fn has_key_reads_one_bit_per_length() {
+        assert!(MAPPING.has_key(b'a', 1));
+        assert!(MAPPING.has_key(b'a', 2));
+        assert!(MAPPING.has_key(b'b', 1));
+        assert!(!MAPPING.has_key(b'b', 2));
+        assert!(!MAPPING.has_key(b'a', 3));
+        assert!(!MAPPING.has_key(b'x', 1));
+        assert!(!MAPPING.has_key(b'a', 0));
     }
 }

@@ -271,5 +271,110 @@
                 "result": true
             }
         ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "calendarRules",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 4,
+                        "day": 31,
+                        "hour": 0,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "calendarRules",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 4,
+                        "day": 30,
+                        "hour": 0,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "calendarRules",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2023,
+                        "month": 11,
+                        "day": 31,
+                        "hour": 0,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "calendarRules",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 1900,
+                        "month": 2,
+                        "day": 29,
+                        "hour": 0,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidTimePartTest",
+        "test": "calendarRules",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "isValidTimePart",
+                "arguments": [
+                    {
+                        "year": 2000,
+                        "month": 2,
+                        "day": 29,
+                        "hour": 0,
+                        "minute": 0,
+                        "second": 0
+                    }
+                ],
+                "result": true
+            }
+        ]
     }
 ]

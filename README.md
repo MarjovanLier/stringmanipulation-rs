@@ -72,6 +72,9 @@ generated inputs ──> tools/oracle.php (PHP) ──┐
 - **Feature**: `tests/feature_api.rs` covers the Rust contract: normal, rejected and edge input
   per function, error types and messages, borrowing, and the `&str` and byte APIs agreeing.
 - **Unit**: each module tests its own parts, such as the strtr() matcher and the calendar maths.
+- **Mutation**: CI runs `cargo mutants` and fails when a mutant survives. A case that a
+  surviving mutant revealed goes into the PHP library as a unit test and golden case, so both
+  ports check it.
 
 ## Tables
 

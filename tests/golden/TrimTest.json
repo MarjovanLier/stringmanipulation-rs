@@ -259,5 +259,54 @@
                 "result": "hello"
             }
         ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRepeatedCharacters",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "bxb",
+                    "bb"
+                ],
+                "result": "x"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRepeatedCharacters",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    "abxba",
+                    "a..cb"
+                ],
+                "result": "x"
+            }
+        ]
+    },
+    {
+        "testClass": "TrimTest",
+        "test": "trimRepeatedCharacters",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "trim",
+                "arguments": [
+                    {
+                        "bytes": "ff78ff"
+                    },
+                    {
+                        "bytes": "ffff"
+                    }
+                ],
+                "result": "x"
+            }
+        ]
     }
 ]

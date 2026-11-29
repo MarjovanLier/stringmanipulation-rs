@@ -1287,5 +1287,170 @@
                 "result": true
             }
         ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 0,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "05",
+                    "H"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 1,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "30",
+                    "i"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 2,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "45",
+                    "s"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 3,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "1970 70",
+                    "Y y"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 4,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "2069 69",
+                    "Y y"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 5,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "2070 70",
+                    "Y y"
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 6,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "1969 69",
+                    "Y y"
+                ],
+                "result": false
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 7,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "00-02-29",
+                    "y-m-d"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 8,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "3:15 PM",
+                    "g:i A"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 9,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "12:00 PM",
+                    "h:i A"
+                ],
+                "result": true
+            }
+        ]
+    },
+    {
+        "testClass": "IsValidDateTest",
+        "test": "fieldRules",
+        "dataSet": 10,
+        "calls": [
+            {
+                "method": "isValidDate",
+                "arguments": [
+                    "11:59 AM",
+                    "h:i A"
+                ],
+                "result": true
+            }
+        ]
     }
 ]
