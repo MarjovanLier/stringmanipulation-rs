@@ -44,15 +44,13 @@ impl ByteSet {
         }
     }
 
-    /// This set plus every byte from `first` to `last`, both included.
-    pub(crate) const fn with_range(mut self, first: u8, last: u8) -> Self {
-        let mut byte = first;
-        while byte < last {
-            self = self.with(byte);
-            byte += 1;
+    /// This set plus every byte from `first` to `last`, both included; nothing when
+    /// `first > last`.
+    pub(crate) const fn with_range(self, first: u8, last: u8) -> Self {
+        Self {
+            low: self.low | half_range(first, last, 0),
+            high: self.high | half_range(first, last, 128),
         }
-
-        self.with(last)
     }
 
     /// True when `byte` is in this set.
@@ -65,6 +63,70 @@ impl ByteSet {
     }
 }
 
+/// The bits of the bytes from `first` to `last` that fall in the half starting at `base`
+/// (0 or 128), as a mask over that half. A closed form, not a loop, so a proof needs no
+/// unwinding: a 257-step loop with symbolic bounds took the solver past 1 GB.
+const fn half_range(first: u8, last: u8, base: u8) -> u128 {
+    let top = base + 127;
+    if first > last || last < base || first > top {
+        return 0;
+    }
+
+    let low = first.saturating_sub(base);
+    let high = 127 - top.saturating_sub(last);
+
+    (u128::MAX >> (127 - (high - low))) << low
+}
+
+#[cfg(kani)]
+mod proofs {
+    use super::ByteSet;
+
+    /// For every set given by its two halves and every byte, `with(added)` contains a byte
+    /// exactly when the set did or the byte is `added`, and nothing else changes. No bound:
+    /// both halves and both bytes are fully symbolic.
+    #[kani::proof]
+    fn with_adds_exactly_one_byte() {
+        let set = ByteSet::from_halves(kani::any(), kani::any());
+        let added: u8 = kani::any();
+        let probe: u8 = kani::any();
+        let after = set.with(added);
+        kani::cover!(added >= 128 && probe == added, "a byte of the high half");
+        assert_eq!(after.contains(probe), set.contains(probe) || probe == added);
+    }
+
+    /// For every set, every `first`, `last` and probe byte, `with_range(first, last)`
+    /// adds exactly the bytes from `first` to `last`, and none when `first > last`. No
+    /// bound.
+    #[kani::proof]
+    fn with_range_adds_exactly_the_range() {
+        let set = ByteSet::from_halves(kani::any(), kani::any());
+        let first: u8 = kani::any();
+        let last: u8 = kani::any();
+        let probe: u8 = kani::any();
+        let after = set.with_range(first, last);
+        kani::cover!(first < 128 && last >= 128, "a range across both halves");
+        assert_eq!(
+            after.contains(probe),
+            set.contains(probe) || (first <= probe && probe <= last)
+        );
+    }
+
+    /// `contains` agrees with a `[bool; 256]` model built by `with` for any two bytes.
+    #[kani::proof]
+    fn contains_matches_a_bool_model() {
+        let one: u8 = kani::any();
+        let two: u8 = kani::any();
+        let mut model = [false; 256];
+        model[usize::from(one)] = true;
+        model[usize::from(two)] = true;
+        let set = ByteSet::EMPTY.with(one).with(two);
+        let probe: u8 = kani::any();
+        kani::cover!(one == two, "the same byte twice");
+        assert_eq!(set.contains(probe), model[usize::from(probe)]);
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::ByteSet;
@@ -74,6 +136,32 @@ mod tests {
         let set = ByteSet::of(b"\0a\x7F").with(0x80).with_range(0xFE, 0xFF);
         let members: Vec<u8> = (0..=u8::MAX).filter(|&byte| set.contains(byte)).collect();
         assert_eq!(members, [0x00, b'a', 0x7F, 0x80, 0xFE, 0xFF]);
+    }
+
+    #[test]
+    fn with_range_adds_every_byte_of_every_range() {
+        for first in 0..=u8::MAX {
+            for last in 0..=u8::MAX {
+                let set = ByteSet::EMPTY.with_range(first, last);
+                for probe in 0..=u8::MAX {
+                    assert_eq!(
+                        set.contains(probe),
+                        first <= probe && probe <= last,
+                        "{first}..{last} at {probe}"
+                    );
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn a_range_keeps_the_bytes_already_in_the_set() {
+        // ByteMask::new reads "ba..c" as `b` and then the range a to c, which holds `b` again.
+        let set = ByteSet::of(b"b\x81")
+            .with_range(b'a', b'c')
+            .with_range(0x80, 0x82);
+        let members: Vec<u8> = (0..=u8::MAX).filter(|&byte| set.contains(byte)).collect();
+        assert_eq!(members, [b'a', b'b', b'c', 0x80, 0x81, 0x82]);
     }
 
     #[test]
