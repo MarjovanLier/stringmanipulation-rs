@@ -70,7 +70,7 @@ generated inputs ──> tools/oracle.php (PHP) ──┐
 - **End to end**: `tests/e2e_php_parity.rs` generates 24,000 calls per seed from fragments that
   reach every branch (prefixes, particles, accents, `\u` escapes, invalid UTF-8, date formats)
   and compares both Rust APIs with PHP. Set `STRINGMANIPULATION_PHP` to a checkout of the PHP
-  library to run it; CI runs it on PHP 8.4 and 8.5 with four seeds.
+  library to run it; CI runs it on PHP 8.4, 8.5 and 8.6 with four seeds.
 - **Feature**: `tests/feature_api.rs` covers the Rust contract: normal, rejected and edge input
   per function, error types and messages, borrowing, and the `&str` and byte APIs agreeing.
 - **Unit**: each module tests its own parts, such as the strtr() matcher and the calendar maths.
@@ -89,6 +89,60 @@ generated inputs ──> tools/oracle.php (PHP) ──┐
   replays its inputs against PHP. Fuzzing runs locally, not in CI.
 - A proof counterexample or a fuzz finding that PHP can observe goes into the PHP library as
   a unit test and golden case, as a surviving mutant does.
+
+## Proof and fuzz results
+
+Run on 29 and 30 November 2026 on an Apple Silicon Mac, with Kani 0.68.0 (CBMC 6.11.0), Verus
+0.2026.11.22.1ce6a59 and cargo-fuzz 0.13.2. Each proof also failed when its function was
+broken on purpose. Time and memory are per proof, measured by `scripts/prove.sh`.
+
+| Function | Proof | Bound | Time, solver peak |
+|---|---|---|---|
+| `ByteSet::with`, `with_range`, `contains` | Kani, against a `[bool; 256]` model | none | 2 s, 37 MB |
+| `ByteMask::new` | Kani, against PHP's `php_charmask()` loop | lists of 5 bytes or fewer | 8 s, 176 MB |
+| `bytes::trim` | Kani: the longest middle slice with both ends outside the mask | 6 bytes, any mask | 3 s, 277 MB |
+| `collapse_spaces` | Kani, against a model; borrows when nothing changes | 4 bytes | 18 s, 613 MB |
+| `bytes::str_replace` | Kani, against a scan by index; borrows when nothing is found | search 0 to 2 bytes, replacement 0 to 2, output 5 bytes or fewer | 66 s, 693 MB at most |
+| `prefix_run` | Kani, against a table of every parse of `(?:[Mm]a?c)+(?! )` | 4 bytes | 35 s, 816 MB |
+| `capitalise_words` | Kani, against a model | 6 bytes | 2 s, 29 MB |
+| `is_letter` | Kani: `LETTERS` is sorted and disjoint; unit test: every code point | none | 6 s, 129 MB |
+| `Mapping::has_key` | Kani | none | 1 s, 45 MB |
+| `Mapping::longest_key` | Kani, against every key of a hand mapping | 4 bytes | 5 s, 104 MB |
+| `Mapping::apply` without keys | Kani: borrows its input | 4 bytes | 14 s, 321 MB |
+| `days_in_month`, `is_valid_time_part` | Kani, against `checkdate()` | year 0 to 32768, other fields any | 2 s, 34 MB |
+| `number`, `two_digits` | Kani, against a digit loop | 5 bytes | 2 s, 79 MB |
+| `normalise` | Kani: gives a real date and time for every field a date can give, and keeps a real time | year 0 to 9999, fields 0 to 99 | 21 s, 82 MB |
+| `parse` | Kani: no panic, fields in range | one token, 4 bytes | 118 s, 678 MB |
+| `is_valid` | Kani: no panic or overflow for any current time (`write` stubbed) | one token, 2 bytes | 83 s, 767 MB |
+| `days_from_civil`, `civil_from_days` | Verus: no overflow, real dates, and every day count comes back | every `i64` day up to `i64::MAX - 719468` | 3 s, 37 MB |
+
+Not proved, with the reason and what covers the function instead:
+
+| Function | Why the proof could not finish | Covered by |
+|---|---|---|
+| `Mapping::apply` with keys | 1 symbolic byte passed 1 GB once a match copies into the owned buffer | unit tests: every input of 2 bytes or fewer for each table; every string of up to 7 bytes from `abx` for a hand mapping; fuzz target `tables` |
+| `capitalise_prefixes` | `str::from_utf8` alone took 633 MB; 1 byte passed 1 GB | the `prefix_run` proof; fuzz target `name_fix` against the regex model |
+| `lowercase_particles` | the loop over 9 particles needs unwind 10; 2 bytes passed 1 GB | fuzz target `name_fix` against a word model |
+| `normalise` keeps every real date | a symbolic date passed 600 s; Verus did not finish the date round trip either | unit test: every date of years 1 to 32767 |
+| `&str` API equals the byte API | a symbolic string costs hundreds of MB; `str_replace` and `trim_chars` on 2 characters passed 1 GB | every fuzz target, on valid UTF-8; the golden replay of both APIs |
+
+Fuzzing, each target for 600 s with `-rss_limit_mb=1024`, seeded from the golden files:
+
+| Target | Checks | Runs | Result |
+|---|---|---|---|
+| `search_words` | no run of spaces or padding; `collapse_spaces` against its model; both APIs | 112 million | clean |
+| `name_fix` | prefix and particle steps against their models; both APIs | 23 million | clean (with `-max_len=1024`; the first run reached the memory limit after 179 s through corpus growth, not one input) |
+| `tables` | each table's `apply` against `strtr()`; `remove_accents` and `utf8_ansi` in both APIs | 2.4 million | clean |
+| `str_replace` | `str_replace` and `str_replace_pairs` against a scan; borrowing; both APIs | 59 million | clean |
+| `trim` | `ByteMask::new` against `php_charmask()`; the longest middle slice; both APIs | 239 million | clean |
+| `is_valid_date` | no panic or overflow for any format and date; both APIs | 201 million | clean |
+| `php_differential` | every function against the PHP library, on PHP 8.4, 8.5 and 8.6 | 8.0, 12.2 and 10.2 million | clean |
+
+To repeat a run: `scripts/prove.sh kani --harness <name> --exact`, `scripts/prove.sh verus`, and
+from `fuzz/`, `cargo run --example seed` once, then
+`cargo +nightly fuzz run <target> -- -max_total_time=600 -rss_limit_mb=1024`. The differential
+target needs `STRINGMANIPULATION_PHP` (a checkout of the PHP library) and, for a PHP version,
+`STRINGMANIPULATION_PHP_BINARY`.
 
 ## Tables
 
