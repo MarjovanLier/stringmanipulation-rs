@@ -34,7 +34,8 @@ kani)
         echo "prove.sh: a cbmc process is already running; never run two Kani runs at once" >&2
         exit 2
     fi
-    command=(env CARGO_BUILD_JOBS=2 cargo kani "$@")
+    # The is_valid proof stubs `write`, and stubbing is still unstable in Kani 0.68.
+    command=(env CARGO_BUILD_JOBS=2 cargo kani -Z stubbing "$@")
     ;;
 verus)
     # civil_from_days needs more than the default solver budget of 10.

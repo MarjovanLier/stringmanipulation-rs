@@ -233,14 +233,24 @@ pub(crate) fn is_valid(date: &[u8], format: &DateFormat, now: DateTime) -> bool 
         return false;
     }
 
-    let normalised = normalise(DateTime {
-        year: parsed.year.unwrap_or(now.year),
+    // checkdate() takes years 1 to 32767, and with a real clock's day of 1 to 31, normalising
+    // moves the year by one at most, so a year further out is never valid. Only `now` can give
+    // one, from a clock past the year 292 billion; it would also overflow days_from_civil.
+    let year = parsed.year.unwrap_or(now.year);
+    if !(0..=32_768).contains(&year) {
+        return false;
+    }
+
+    let Some(normalised) = normalise(DateTime {
+        year,
         month,
         day: parsed.day.unwrap_or(now.day),
         hour,
         minute,
         second,
-    });
+    }) else {
+        return false;
+    };
 
     write(normalised, format) == date && is_valid_time_part(normalised)
 }
@@ -360,11 +370,17 @@ fn two_digits(rest: &mut &[u8]) -> Option<i64> {
 }
 
 /// Carries seconds into minutes, minutes into hours and hours into days, and moves days across
-/// month ends, as PHP does with 31 April or hour 24. The month is already 1 to 12.
-const fn normalise(date: DateTime) -> DateTime {
-    let days = days_from_civil(date.year, date.month, 1) + date.day - 1;
+/// month ends, as PHP does with 31 April or hour 24. The month is already 1 to 12 and the year 0
+/// to 32768. `None` when the result is past `i64` seconds, which only fields from a broken clock
+/// reach; the sum is in `i128`, where every `i64` field fits.
+fn normalise(date: DateTime) -> Option<DateTime> {
+    let days = i128::from(days_from_civil(date.year, date.month, 1)) + i128::from(date.day) - 1;
+    let seconds = days * 86_400
+        + i128::from(date.hour) * 3600
+        + i128::from(date.minute) * 60
+        + i128::from(date.second);
 
-    from_unix_seconds(days * 86_400 + date.hour * 3600 + date.minute * 60 + date.second)
+    i64::try_from(seconds).ok().map(from_unix_seconds)
 }
 
 /// The date and time for seconds since 1970-01-01 00:00:00 UTC.
@@ -464,9 +480,274 @@ const fn civil_from_days(days: i64) -> (i64, i64, i64) {
     (year, month, day)
 }
 
+#[cfg(kani)]
+mod proofs {
+    use super::{
+        DateFormat, DateTime, Token, days_in_month, is_valid, is_valid_time_part, normalise,
+        number, parse, two_digits,
+    };
+
+    /// The Gregorian leap-year rule, written out.
+    fn leap(year: i64) -> bool {
+        (year % 4 == 0 && year % 100 != 0) || year % 400 == 0
+    }
+
+    /// The month lengths `checkdate()` uses, as a table.
+    fn month_length(year: i64, month: i64) -> i64 {
+        const LENGTHS: [i64; 12] = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+        let index = usize::try_from(month - 1).unwrap();
+        LENGTHS[index] + i64::from(month == 2 && leap(year))
+    }
+
+    /// For every year and every month 1 to 12, `days_in_month` equals the table plus the
+    /// leap day. Bound: the year is within checkdate()'s 1 to 32767 plus one either side, as
+    /// division of a full `i64` by a constant took the solver past 1 GB in earlier proofs.
+    #[kani::proof]
+    fn days_in_month_matches_checkdate() {
+        let year: i64 = kani::any();
+        let month: i64 = kani::any();
+        kani::assume((0..=32_768).contains(&year) && (1..=12).contains(&month));
+        kani::cover!(
+            month == 2 && year % 100 == 0 && year % 400 != 0,
+            "a century"
+        );
+        assert_eq!(days_in_month(year, month), month_length(year, month));
+    }
+
+    /// For every date and time with a year in 0 to 32768 and any other fields,
+    /// `is_valid_time_part` equals `checkdate()` plus the clock ranges. Bound: the year.
+    #[kani::proof]
+    fn is_valid_time_part_matches_checkdate() {
+        let parts = DateTime {
+            year: kani::any(),
+            month: kani::any(),
+            day: kani::any(),
+            hour: kani::any(),
+            minute: kani::any(),
+            second: kani::any(),
+        };
+        kani::assume((0..=32_768).contains(&parts.year));
+        let date = parts.year >= 1
+            && parts.year <= 32_767
+            && parts.month >= 1
+            && parts.month <= 12
+            && parts.day >= 1
+            && parts.day <= month_length(parts.year, parts.month);
+        let time = parts.hour >= 0
+            && parts.hour < 24
+            && parts.minute >= 0
+            && parts.minute < 60
+            && parts.second >= 0
+            && parts.second < 60;
+        kani::cover!(date && time && parts.day == 29, "a leap day");
+        assert_eq!(is_valid_time_part(parts), date && time);
+    }
+
+    /// `number` on `N` symbolic bytes with at most `max` digits reads the leading digits,
+    /// up to `max`, as a decimal number and leaves the rest; with no leading digit it reads
+    /// nothing and leaves the input.
+    fn check_number<const N: usize>(max: usize) {
+        let input: [u8; N] = kani::any();
+        let mut digits = 0;
+        let mut value = 0;
+        while digits < max && digits < N && input[digits].is_ascii_digit() {
+            value = value * 10 + i64::from(input[digits] - b'0');
+            digits += 1;
+        }
+        let mut rest = &input[..];
+        let read = number(&mut rest, max);
+        kani::cover!(digits == max, "as many digits as allowed");
+        if digits == 0 {
+            assert_eq!(read, None);
+            assert_eq!(rest.len(), N);
+        } else {
+            assert_eq!(read, Some(value));
+            assert_eq!(rest.len(), N - digits);
+        }
+    }
+
+    /// `check_number` for 3 bytes with 2 digits at most, as `d`, `m`, `H` and `y` read.
+    #[kani::proof]
+    #[kani::unwind(5)]
+    fn number_reads_two_digits() {
+        check_number::<3>(2);
+    }
+
+    /// `check_number` for 5 bytes with 4 digits at most, as `Y` reads.
+    #[kani::proof]
+    #[kani::unwind(7)]
+    fn number_reads_four_digits() {
+        check_number::<5>(4);
+    }
+
+    /// For every input of 0 to 3 bytes, `two_digits` reads exactly two leading digits or
+    /// nothing, and leaves the input when it reads nothing.
+    #[kani::proof]
+    #[kani::unwind(5)]
+    fn two_digits_reads_exactly_two() {
+        let buffer: [u8; 3] = kani::any();
+        let length: usize = kani::any();
+        kani::assume(length <= 3);
+        let input = &buffer[..length];
+        let mut rest = input;
+        let read = two_digits(&mut rest);
+        let both = length >= 2 && input[0].is_ascii_digit() && input[1].is_ascii_digit();
+        kani::cover!(both && length == 3, "two digits and more");
+        if both {
+            assert_eq!(
+                read,
+                Some(i64::from(input[0] - b'0') * 10 + i64::from(input[1] - b'0'))
+            );
+            assert_eq!(rest.len(), length - 2);
+        } else {
+            assert_eq!(read, None);
+            assert_eq!(rest.len(), length);
+        }
+    }
+
+    /// For every real time on 29 February 2024, `normalise` returns the date and time as they
+    /// are. Bound: one date. With a symbolic date as well the run passed 600 s, so the unit
+    /// test `normalise_keeps_every_real_date` checks every date of years 1 to 32767.
+    #[kani::proof]
+    #[kani::solver(kissat)]
+    fn normalise_keeps_a_real_time() {
+        let date = DateTime {
+            year: 2024,
+            month: 2,
+            day: 29,
+            hour: kani::any(),
+            minute: kani::any(),
+            second: kani::any(),
+        };
+        kani::assume(is_valid_time_part(date));
+        kani::cover!(
+            date.hour == 23 && date.minute == 59 && date.second == 59,
+            "the last second"
+        );
+        assert_eq!(normalise(date), Some(date));
+    }
+
+    /// A stand-in for `write`, whose `format!` calls took the solver past 1 GB. `write` holds
+    /// no arithmetic that can overflow (`%` and `rem_euclid` by constants), so the proof below
+    /// loses nothing about overflow; it does lose the comparison with the date.
+    fn written(_: DateTime, _: &DateFormat) -> Vec<u8> {
+        Vec::new()
+    }
+
+    /// For every field a date can give (year 0 to 9999, month 1 to 12, day, hour, minute and
+    /// second 0 to 99), `normalise` gives a real date and time, carrying overflow into the
+    /// next field. Bound: those ranges, the ones `number` and `two_digits` allow.
+    #[kani::proof]
+    #[kani::solver(kissat)]
+    fn normalise_gives_a_real_time() {
+        let date = DateTime {
+            year: kani::any(),
+            month: kani::any(),
+            day: kani::any(),
+            hour: kani::any(),
+            minute: kani::any(),
+            second: kani::any(),
+        };
+        kani::assume((0..=9_999).contains(&date.year) && (1..=12).contains(&date.month));
+        kani::assume((0..=99).contains(&date.day) && (0..=99).contains(&date.hour));
+        kani::assume((0..=99).contains(&date.minute) && (0..=99).contains(&date.second));
+        let normalised = normalise(date).unwrap();
+        kani::cover!(
+            date.day == 0 && date.month == 1,
+            "back into the year before"
+        );
+        assert!((1..=12).contains(&normalised.month));
+        assert!(
+            normalised.day >= 1
+                && normalised.day <= month_length(normalised.year, normalised.month)
+        );
+        assert!((0..24).contains(&normalised.hour));
+        assert!((0..60).contains(&normalised.minute) && (0..60).contains(&normalised.second));
+    }
+
+    /// Every format token, plus a literal of any byte.
+    fn token() -> Token {
+        const TOKENS: [Token; 15] = [
+            Token::Day,
+            Token::DayUnpadded,
+            Token::Month,
+            Token::MonthUnpadded,
+            Token::Year,
+            Token::YearTwoDigits,
+            Token::Hour,
+            Token::HourUnpadded,
+            Token::TwelveHour,
+            Token::TwelveHourUnpadded,
+            Token::Minute,
+            Token::Second,
+            Token::MeridianUpper,
+            Token::MeridianLower,
+            Token::Whitespace,
+        ];
+        let index: usize = kani::any();
+        if index < TOKENS.len() {
+            TOKENS[index]
+        } else {
+            Token::Literal(kani::any())
+        }
+    }
+
+    /// For every one-token format and every date of 4 bytes or fewer, `parse` does not panic,
+    /// and a field it reads is in the range of its digits. Bound: those sizes.
+    #[kani::proof]
+    #[kani::unwind(6)]
+    #[kani::solver(kissat)]
+    fn parse_reads_one_token_safely() {
+        let buffer: [u8; 4] = kani::any();
+        let length: usize = kani::any();
+        kani::assume(length <= 4);
+        let format = DateFormat(std::borrow::Cow::Owned(vec![token()]));
+        let parsed = parse(&buffer[..length], &format);
+        kani::cover!(
+            parsed.as_ref().is_some_and(|fields| fields.year.is_some()),
+            "a year"
+        );
+        if let Some(fields) = parsed {
+            assert!(fields.year.is_none_or(|year| (0..=9_999).contains(&year)));
+            assert!(fields.month.is_none_or(|month| (0..=99).contains(&month)));
+            assert!(fields.day.is_none_or(|day| (0..=99).contains(&day)));
+            assert!(fields.hour.is_none_or(|hour| (0..=99).contains(&hour)));
+        }
+    }
+
+    /// For every current time, with every field any `i64`, every one-token format and every
+    /// date of 2 bytes or fewer, `is_valid` does not panic or overflow. Bound: those sizes;
+    /// no bound on the current time. `write` is replaced by `written`.
+    #[kani::proof]
+    #[kani::unwind(5)]
+    #[kani::solver(kissat)]
+    #[kani::stub(super::write, written)]
+    fn is_valid_never_overflows_for_any_now() {
+        let now = DateTime {
+            year: kani::any(),
+            month: kani::any(),
+            day: kani::any(),
+            hour: kani::any(),
+            minute: kani::any(),
+            second: kani::any(),
+        };
+        let buffer: [u8; 2] = kani::any();
+        let length: usize = kani::any();
+        kani::assume(length <= 2);
+        let format = DateFormat(std::borrow::Cow::Owned(vec![token()]));
+        kani::cover!(
+            (0..=32_768).contains(&now.year) && now.day > 1_000_000_000_000 && length == 2,
+            "a broken clock's day reaches normalise"
+        );
+        let _ = is_valid(&buffer[..length], &format, now);
+    }
+}
+
 #[cfg(test)]
 mod tests {
-    use super::{DateFormat, DateTime, civil_from_days, days_from_civil, is_valid};
+    use super::{
+        DateFormat, DateTime, civil_from_days, days_from_civil, from_unix_seconds, is_valid,
+    };
 
     const NOW: DateTime = DateTime {
         year: 2026,
@@ -511,8 +792,61 @@ mod tests {
     }
 
     #[test]
+    fn a_clock_far_from_any_real_time_gives_false_without_overflow() {
+        // now() gives i64::MAX seconds for a clock past that, about the year 292 billion.
+        let far = from_unix_seconds(i64::MAX);
+        assert!(!valid("99", "H", far));
+        assert!(!valid("05", "i", far));
+        for broken in [
+            DateTime {
+                year: i64::MIN,
+                ..NOW
+            },
+            DateTime {
+                year: i64::MAX,
+                ..NOW
+            },
+            DateTime {
+                day: i64::MAX,
+                ..NOW
+            },
+            DateTime {
+                day: i64::MIN,
+                ..NOW
+            },
+            DateTime {
+                hour: i64::MAX,
+                minute: i64::MAX,
+                second: i64::MAX,
+                ..NOW
+            },
+        ] {
+            assert!(!valid("05", "m", broken));
+        }
+    }
+
+    #[test]
     fn default_format_matches_its_php_spelling() {
         assert_eq!(DateFormat::new("Y-m-d H:i:s").unwrap(), DateFormat::DEFAULT);
+    }
+
+    #[test]
+    fn normalise_keeps_every_real_date() {
+        for year in 1..=32_767 {
+            for month in 1..=12 {
+                for day in 1..=super::days_in_month(year, month) {
+                    let date = DateTime {
+                        year,
+                        month,
+                        day,
+                        hour: 23,
+                        minute: 59,
+                        second: 59,
+                    };
+                    assert_eq!(super::normalise(date), Some(date));
+                }
+            }
+        }
     }
 
     #[test]
