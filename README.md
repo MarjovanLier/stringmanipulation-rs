@@ -3,7 +3,7 @@
 A Rust port of the PHP library
 [marjovanlier/stringmanipulation](https://github.com/MarjovanLier/StringManipulation):
 search normalisation, accent removal, surname formatting and date validation, with the same
-results as PHP, byte for byte.
+results as PHP, byte for byte. The version number equals the PHP release that the crate matches.
 
 - No runtime dependencies and no `unsafe`.
 - The library code cannot panic: Clippy denies `unwrap`, `expect`, `panic` and indexing.
